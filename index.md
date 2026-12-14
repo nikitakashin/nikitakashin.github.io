@@ -1,0 +1,26 @@
+# Сямыч — музыка, видео и тесты нейросетей
+
+[Личная страница](https://nikitakashin.github.io/)
+
+Музыкант, программист, электрик.
+
+Пишу рэп и код. Иногда они пересекаются. У меня есть альбом «Пятничный деплой в прод» и скрипт, который обрабатывает голос плагинами из FL Studio, пока сама FL Studio закрыта.
+
+На канале AI Native Сямыч я проверяю нейросети на своих задачах. Здесь выкладываю то, что не влезло в ролик — замеры, работы моделей и записи для сравнения.
+
+[ВК Видео](https://www.youtube.com/@privichka_sozdavat) · [MAX](https://t.me/syamich3912)
+
+[Пиксельный портрет Сямыча от GPT-6.3 Astra](https://nikitakashin.github.io/gpt-6.3-astra.svg)
+
+## Тесты нейросетей
+
+- [Сямыч Бенч](https://nikitakashin.github.io/syamich-bench/index.md) — Кто лучше нарисует мой портрет и соберёт ночной город на Three.js? В рейтинге есть оценки, цена каждого теста и сами работы.
+- [Нейропатруль](https://nikitakashin.github.io/neuro-patrouille/index.md) — Что потянет MacBook с 24 ГБ памяти? Проверяю на своих роликах, как нейросети расшифровывают речь, убирают шум и меняют фон.
+- [Аналоги Suno](https://nikitakashin.github.io/neuro-patrouille/suno/index.md) — Десять песен на русском, у каждой две версии. Включай по очереди ACE Music Flash и YuE2 и слушай, кто как поёт и где ставит ударения.
+
+## Моя музыка
+
+- [Пятничный деплой в прод](https://band.link/VmLCG)
+- [SAMARA GANG](https://band.link/Cdrwh)
+- [Краски](https://band.link/Guovk)
+- [Сямыч на Яндекс Музыке](https://music.yandex.ru/artist/21722868)

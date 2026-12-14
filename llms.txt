@@ -1,0 +1,18 @@
+# Сямыч
+
+> Личный сайт Сямыча и материалы канала AI Native Сямыч. Результаты авторских тестов относятся к указанным моделям, устройствам и датам. Язык материалов — русский.
+
+## Страницы в Markdown
+
+- [Сямыч](https://nikitakashin.github.io/index.md) — об авторе, музыка и проекты.
+- [Сямыч Бенч](https://nikitakashin.github.io/syamich-bench/index.md) — методика, оценки, цена API и ссылки на работы.
+- [Нейропатруль](https://nikitakashin.github.io/neuro-patrouille/index.md) — запуск локальных моделей на MacBook, расход памяти, скорость и выводы.
+- [Аналоги Suno](https://nikitakashin.github.io/neuro-patrouille/suno/index.md) — записи на русском языке, промпты и затраты ресурсов на генерацию.
+
+## Исходные данные
+
+- [Рейтинг в JSON](https://nikitakashin.github.io/syamich-bench/data/results.json)
+- [Тесты на MacBook в JSON](https://nikitakashin.github.io/neuro-patrouille/data/subjects.json)
+- [Тексты и задания в JSON](https://nikitakashin.github.io/neuro-patrouille/suno/songs.json)
+- [Параметры генераций и замеры в JSON](https://nikitakashin.github.io/neuro-patrouille/suno/results.json)
+- [Карта HTML-страниц](https://nikitakashin.github.io/sitemap.xml)

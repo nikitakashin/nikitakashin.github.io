@@ -1,6 +1,6 @@
 :root{--ink:#1f1c26;--paper:#f7f5ed;--purple:#7541de;--lime:#c4f56b;--line:2px solid var(--ink)}
 *{box-sizing:border-box}
-body{max-width:1192px;margin:auto;padding:0 4%;color:var(--ink);background:var(--paper);font:17px/1.5 Arial,sans-serif}
+body{max-width:1192px;margin:auto;padding:0 min(4%,54px);color:var(--ink);background:var(--paper);font:17px/1.5 Arial,sans-serif}
 a,button{color:inherit;text-decoration:none;cursor:pointer}
 a:focus-visible,button:focus-visible{outline:4px solid #2d64e3;outline-offset:4px}
 h1,h2,h3,p,figure{margin:0}
@@ -21,8 +21,8 @@ h1 span{color:var(--purple)}
 .intro{max-width:560px;color:#494550;font-size:18px;margin:16px 0 28px;text-wrap:pretty}
 .intro a{color:#6333bc;text-decoration:underline;text-underline-offset:3px}
 .social{gap:9px;flex-wrap:wrap;font-size:15px}
-.social a{border:var(--line);border-radius:50px;min-height:44px;padding:0 15px;gap:8px}
-.social svg{fill:#ef2841;width:20px}
+.social a{min-width:112px;justify-content:center;border:var(--line);border-radius:50px;min-height:44px;padding:0 15px;gap:8px}
+.intro + .intro{margin-top:-16px}
 .social a:hover,button:hover{background:var(--lime);color:var(--ink)}
 .portrait-wrap{display:grid;place-items:center;position:relative;background:radial-gradient(#9993aa 1.1px,transparent 1.2px) center/13px 13px;padding:12px 0}
 figure{width:min(82%,314px);background:white;border:var(--line);box-shadow:7px 7px var(--ink);transform:rotate(3deg)}
