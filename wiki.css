@@ -104,7 +104,6 @@ th:first-child .piclabel{justify-content:start}
 .parts label:is(.highlight,:hover,:focus-within){background:var(--shade)}
 .parts .sprite{width:30px;height:30px}
 .qty{font-weight:bold;font-variant-numeric:tabular-nums}
-img[src$="/ultimate_catalyst.png"]{object-fit:cover;object-position:top}
 @media(max-width:1020px){
   .wiki .read{gap:3%}
   .recipe{padding:12px;gap:13px}
