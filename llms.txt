@@ -1,6 +1,6 @@
 # Сямыч
 
-> Личный сайт Сямыча и материалы канала AI Native Сямыч. Результаты авторских тестов относятся к указанным моделям, устройствам и датам. Язык материалов — русский.
+> Личный сайт Сямыча и материалы канала AI Native Сямыч. Результаты авторских тестов относятся к указанным моделям, устройствам и датам. Статьи о сборках опубликованы на русском и английском.
 
 ## Страницы в Markdown
 
@@ -8,6 +8,13 @@
 - [Сямыч Бенч](https://nikitakashin.github.io/syamich-bench/index.md) — методика, оценки, цена API и ссылки на работы.
 - [Нейропатруль](https://nikitakashin.github.io/neuro-patrouille/index.md) — запуск локальных моделей на MacBook, расход памяти, скорость и выводы.
 - [Аналоги Suno](https://nikitakashin.github.io/neuro-patrouille/suno/index.md) — записи на русском языке, промпты и затраты ресурсов на генерацию.
+
+## Сямыч Play
+
+- [Гречка для RimWorld 1.7 — сборка Grechka World из 113 модов](https://nikitakashin.github.io/ru/rimworld-grechka-world/index.md)
+- [Grechka World for RimWorld 1.7 — a 113-mod colony pack](https://nikitakashin.github.io/en/rimworld-grechka-world/index.md)
+- [ATM11 To the Sky by Сямыч — скайблок для Minecraft 26.1.2](https://nikitakashin.github.io/ru/atm11-to-the-sky/index.md)
+- [ATM11 To the Sky by Syamich — Minecraft 26.1.2 Skyblock guide](https://nikitakashin.github.io/en/atm11-to-the-sky/index.md)
 
 ## Исходные данные
 
