@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Grechka World for RimWorld 1.7 — a 113-mod colony pack</title>
-  <meta name="description" content="Find the Grechka World download for RimWorld 1.7. Plan your first 100 steel, build a T1 assembly bench and troubleshoot a disk storage network.">
+  <meta name="description" content="Download Grechka World for RimWorld 1.7. Explore assembly benches, storage disks, autocrafting, solar panels, farms, drones and jewellery in the illustrated wiki.">
   <link rel="canonical" href="https://nikitakashin.github.io/en/rimworld-grechka-world/">
   <link rel="alternate" hreflang="ru" href="https://nikitakashin.github.io/ru/rimworld-grechka-world/">
   <link rel="alternate" hreflang="en" href="https://nikitakashin.github.io/en/rimworld-grechka-world/">
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ru_RU">
   <meta property="og:title" content="Grechka World for RimWorld 1.7 — a 113-mod colony pack">
-  <meta property="og:description" content="Find the Grechka World download for RimWorld 1.7. Plan your first 100 steel, build a T1 assembly bench and troubleshoot a disk storage network.">
+  <meta property="og:description" content="Download Grechka World for RimWorld 1.7. Explore assembly benches, storage disks, autocrafting, solar panels, farms, drones and jewellery in the illustrated wiki.">
   <meta property="og:url" content="https://nikitakashin.github.io/en/rimworld-grechka-world/">
   <meta property="og:image" content="https://nikitakashin.github.io/colony-share.png">
   <meta property="og:image:width" content="1200">
@@ -34,11 +34,12 @@
   "url": "https://nikitakashin.github.io/en/rimworld-grechka-world/",
   "mainEntityOfPage": "https://nikitakashin.github.io/en/rimworld-grechka-world/",
   "headline": "Grechka World for RimWorld 1.7 — a 113-mod colony pack",
-  "description": "Find the Grechka World download for RimWorld 1.7. Plan your first 100 steel, build a T1 assembly bench and troubleshoot a disk storage network.",
+  "description": "Download Grechka World for RimWorld 1.7. Explore assembly benches, storage disks, autocrafting, solar panels, farms, drones and jewellery in the illustrated wiki.",
   "inLanguage": "en",
   "isPartOf": {
     "@id": "https://nikitakashin.github.io/#site"
   },
+  "dateModified": "2026-12-15",
   "datePublished": "2026-12-15",
   "author": {
     "@type": "Person",
@@ -52,8 +53,10 @@
   }
 }
   </script>
+  <link rel="stylesheet" href="/wiki.css">
+  <script defer src="/wiki.js"></script>
 </head>
-<body>
+<body class="wiki grechka">
 <header>
   <a class="logo" href="/#games" lang="ru"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M12 0h12l-8 10h10L5 28l6-13H2Z"/></svg>Сямыч Play</a>
   <nav class="language" aria-label="Language"><a lang="ru" hreflang="ru" href="/ru/rimworld-grechka-world/">RU</a><span aria-current="page">EN</span></nav>
@@ -66,28 +69,54 @@
       <h1>Grechka World</h1>
       <p class="lead">How a joke about porridge turned into a 113-mod RimWorld pack. Here’s where your first 100 steel goes and why the storage network needs two kinds of wiring.</p>
       <a class="action" href="https://t.me/syamich3912/823">Open the Telegram post ↗</a>
+      <a class="jump" href="#wiki">Mini wiki ↓</a>
     </div>
     <img src="/colony.svg" alt="" width="112" height="80">
   </div>
+  <section class="directory" id="wiki">
+    <div class="find">
+      <h2>Colony handbook</h2>
+      <div class="lookup" hidden>
+        <input type="search" aria-label="Search the wiki" placeholder="Try a 1K disk or caravan" autocomplete="off" aria-controls="matches">
+        <div id="matches" aria-live="polite" hidden></div>
+      </div>
+    </div>
+    <div class="featured"><a href="#workbenches"><img class="sprite " src="/play-assets/grechka/bench-1.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Benches T1–T5</span></a>
+<a href="#storage-network"><img class="sprite " src="/play-assets/grechka/controller.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Storage and disks</span></a>
+<a href="#solar"><img class="sprite " src="/play-assets/grechka/solar-1.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Solar panels</span></a>
+<a href="#farming"><img class="sprite " src="/play-assets/grechka/farm-3.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Farms</span></a>
+<a href="#drones"><img class="sprite " src="/play-assets/grechka/rescue.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Drones</span></a>
+<a href="#gems"><img class="sprite " src="/play-assets/grechka/jewelers-bench.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Diamonds</span></a>
+</div>
+  </section>
   <div class="read">
-    <nav aria-label="Contents">
-      <p class="label"><span class="dot"></span>In this guide</p>
-      <a href="#download">Where to get the modpack</a>
-<a href="#story">Why name a mod after buckwheat?</a>
-<a href="#start">Where your first 100 steel goes</a>
-<a href="#storage">Why won’t the network see my disk?</a>
+    <nav class="contents" aria-label="Contents">
+      <a class="label" href="#wiki"><span class="dot"></span>Mini wiki ↑</a>
+      <a href="#download">Download</a>
+<a href="#story">The story</a>
+<a href="#start">First 100 steel</a>
+<a href="#storage">Connecting a disk</a>
 <a href="#next">Beyond the workshop</a>
+<a href="#workbenches">Benches T1–T5</a>
+<a href="#storage-network">Storage and disks</a>
+<a href="#solar">Solar panels</a>
+<a href="#farming">Farms</a>
+<a href="#drones">Drones</a>
+<a href="#gems">Diamonds</a>
+
     </nav>
     <div class="prose">
-<h2 id="download">Where to get the modpack</h2>
+<section class="chapter" id="download"><h2>Where to get the modpack</h2>
 <p>There are two links in <a href="https://t.me/syamich3912/823">my Telegram post</a>. For the full pack, follow the second one, on the line that mentions 113 mods. It opens the message with the archive in a group chat.</p>
 <p>The first link takes you to <a href="https://github.com/nikitakashin/syamich-grechka-mod">my source code on GitHub</a>. You can check the load order in ModsConfig.xml in the <a href="https://github.com/nikitakashin/syamich-grechka-mod/tree/main/profiles/GrechkaWorld">Grechka World profile</a>. That profile has Royalty, Ideology and Biotech enabled. Check your expansions before starting.</p>
 <p class="note">Start a new colony with a separate mod setup. Back up your save and ModsConfig.xml before trying an existing colony. The GitHub source ZIP leaves out compiled DLLs and third-party mods.</p>
-<h2 id="story">Why name a mod after buckwheat?</h2>
+</section>
+<section class="chapter" id="story"><h2>Why name a mod after buckwheat?</h2>
 <p>I wanted to name my IndustrialCraft add-on after myself. My surname is Kashin, which sounds like the Russian word for porridge, kasha. My favourite kind is grechka. Buckwheat.</p>
 <p>Somehow this led to a Minecraft mod where you dug buckwheat out of a river with a shovel and mixed it with uranium to make fuel. I told <a href="https://t.me/syamich3912/822">the original story in Russian</a>.</p>
 <p>More than a decade later I brought the name back for RimWorld. There’s a particular moment I love in technical Minecraft. You finish making a component by hand, look at the next recipe and realise you need forty more. Time to build a factory.</p>
-<h2 id="start">Where your first 100 steel goes</h2>
+</section>
+<section class="chapter" id="start"><h2>Where your first 100 steel goes</h2>
 <p>Open the Grechka World quest book. The first two milestones ask you to stockpile 40 steel and then 80. Mining, trading and starting supplies all count. The book leaves the steel in your colony, so the first 40 counts towards the next goal too.</p>
 <ol>
 <li>Reach 80 steel and collect the four regular components from the second quest. Get another 20 steel while you’re at it.</li>
@@ -95,12 +124,163 @@
 <li>Use the casing, the remaining 60 steel and two components to build a T1 assembly bench. Now you can produce components in batches.</li>
 </ol>
 <p>The quest for 30 rice is optional. You can get the workshop running while the first crop grows.</p>
-<h2 id="storage">Why won’t the network see my disk?</h2>
+</section>
+<section class="chapter" id="storage"><h2>Why won’t the network see my disk?</h2>
 <p>Grechka Storage uses two networks. Underground quartz cable carries the signal. You also need a separate power line. Connect a controller to a 1×1 disk drive, then install a disk through the controller. Deposit two different items and make sure you can retrieve both.</p>
 <p>Each disk has a capacity limit and 63 slots for distinct item types. If the network still accepts steel but refuses a brand new item, check the type counter. A second disk gives you more slots.</p>
 <p>When you unlock autocrafting, put the crafter next to the benches. It visits each in turn. If four benches are waiting on one crafter, a second one can take on work in parallel. Upgrading the crafter improves its speed. The production bonuses come from the bench itself.</p>
-<h2 id="next">Beyond the workshop</h2>
+</section>
+<section class="chapter" id="next"><h2>Beyond the workshop</h2>
 <p>I like to leave room next to the workshop for the next four industrial tiers. Once components are rolling off the line you can also branch out. Grechka Drones adds rescue and caravan drones, while Grechka Treasures lets you hunt for gems and turn them into jewellery.</p>
+</section>
+<section class="chapter" id="workbenches"><h2>Assembly benches</h2>
+<p>All five benches take up a 3×1 footprint. Leave room for a worker and run a power line for T2. Recipes throughout this guide list base costs before production bonuses.</p>
+<div class="entry rim-entry" id="item-bench-1" data-alias="Базовый сборочный верстак">
+<a class="specimen" href="/play-assets/grechka/bench-1.png" aria-label="Open image — Basic assembly bench"><img class="sprite" src="/play-assets/grechka/bench-1.png" alt="Basic assembly bench" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T1 · no electricity</span><h3><a href="#item-bench-1">Basic assembly bench</a></h3><p>A colonist with Crafting 4 can turn 60 steel into five components in one batch. Budget 160 steel to cover the housing, the bench and that first batch.</p></div>
+</div>
+<div class="entry rim-entry" id="item-bench-2" data-alias="Продвинутый сборочный верстак">
+<a class="specimen" href="/play-assets/grechka/bench-2.png" aria-label="Open image — Advanced assembly bench"><img class="sprite" src="/play-assets/grechka/bench-2.png" alt="Advanced assembly bench" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T2 · 350 W · speed ×2</span><h3><a href="#item-bench-2">Advanced assembly bench</a></h3><p>Set aside a T2 housing, 60 steel, two components and two advanced components. To make the housing on T1, combine a basic housing with 20 steel, 10 plasteel and two more advanced components.</p></div>
+</div>
+<div class="entry rim-entry" id="item-bench-3" data-alias="Меха-верстак (T3)">
+<a class="specimen" href="/play-assets/grechka/bench-3.png" aria-label="Open image — Mecha workbench (T3)"><img class="sprite" src="/play-assets/grechka/bench-3.png" alt="Mecha workbench (T3)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T3 · 840 W · speed ×5</span><h3><a href="#item-bench-3">Mecha workbench (T3)</a></h3><p>Build it with a mecha-housing, two mecha-components, 40 plasteel and 10 uranium. The 20% output bonus on regular products carries over between batches.</p></div>
+</div>
+<div class="entry rim-entry" id="item-bench-4" data-alias="Архо-верстак (T4)">
+<a class="specimen" href="/play-assets/grechka/bench-4.png" aria-label="Open image — Archo workbench (T4)"><img class="sprite" src="/play-assets/grechka/bench-4.png" alt="Archo workbench (T4)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T4 · 2,800 W · speed ×15</span><h3><a href="#item-bench-4">Archo workbench (T4)</a></h3><p>Use an archotech housing, two archotech components and 60 plasteel. Eligible recipes use 35% less material and yield 50% more. This is a good place to make supplies for T5.</p></div>
+</div>
+<div class="entry rim-entry" id="item-bench-5" data-alias="Гречневый верстак (T5)">
+<a class="specimen" href="/play-assets/grechka/bench-5.png" aria-label="Open image — Grechka workbench (T5)"><img class="sprite" src="/play-assets/grechka/bench-5.png" alt="Grechka workbench (T5)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T5 · 11,200 W · speed ×60</span><h3><a href="#item-bench-5">Grechka workbench (T5)</a></h3><p>Combine a Grechka housing, two Grechka components and 80 plasteel. Regular products get double output. A single bench draws as much power as four T4 benches.</p></div>
+</div>
+</section>
+<section class="chapter" id="storage-network"><h2>Storage and autocrafting</h2>
+<p>Start with a controller, a rack and a single disk. The two buildings draw 520 W together. Adding a T3 crafter brings the total to 1,020 W.</p>
+<h3>Network power</h3>
+<div class="power" hidden>
+<div class="power-head"><span>One controller · 400 W</span><output aria-live="polite">520 W</output></div>
+<label><img class="sprite" src="/play-assets/grechka/rack.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Disk drives · 120 W</span><input type="range" min="1" max="10" value="1" data-watts="120"><output>1</output></label>
+<label><img class="sprite" src="/play-assets/grechka/crafter-3.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>T3 crafters · 500 W</span><input type="range" min="0" max="10" value="0" data-watts="500"><output>0</output></label>
+</div>
+<p>This covers the controller, drives and crafters. Add power for connected production benches separately.</p>
+<div class="entry rim-entry" id="item-processor" data-alias="Кварцевый процессор">
+<a class="specimen" href="/play-assets/grechka/processor.png" aria-label="Open image — Quartz processor"><img class="sprite" src="/play-assets/grechka/processor.png" alt="Quartz processor" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Yield · 2 processors</span><h3><a href="#item-processor">Quartz processor</a></h3><p>Combine a printed quartz circuit, a printed silicon element and a component. The resulting pair covers both the 1K memory cell and the disk that uses it.</p></div>
+</div>
+<div class="entry rim-entry" id="item-controller" data-alias="Контроллер Storage">
+<a class="specimen" href="/play-assets/grechka/controller.png" aria-label="Open image — Storage controller"><img class="sprite" src="/play-assets/grechka/controller.png" alt="Storage controller" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">1×1 · 400 W</span><h3><a href="#item-controller">Storage controller</a></h3><p>Connect the controller to power and run a separate quartz cable to the disk rack. Set filters and priorities independently for regular and freezing disks.</p></div>
+</div>
+<div class="entry rim-entry" id="item-rack" data-alias="Дисковый блок Storage">
+<a class="specimen" href="/play-assets/grechka/rack.png" aria-label="Open image — Storage disk rack"><img class="sprite" src="/play-assets/grechka/rack.png" alt="Storage disk rack" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">10 slots · 120 W</span><h3><a href="#item-rack">Storage disk rack</a></h3><p>Use 60 steel, an advanced component, two quartz processors, a silver processor and a gold processor. Moving the rack keeps the disks inside. Deconstruction returns them intact.</p></div>
+</div>
+<div class="entry rim-entry" id="item-disk-1k" data-alias="Диск хранения 1K">
+<a class="specimen" href="/play-assets/grechka/disk-1k.png" aria-label="Open image — Storage disk 1K"><img class="sprite" src="/play-assets/grechka/disk-1k.png" alt="Storage disk 1K" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">1,024 bytes · 63 types</span><h3><a href="#item-disk-1k">Storage disk 1K</a></h3><p>Make a 1K memory cell with 10 steel and one processor each of quartz and silver. Add 10 more steel and another quartz processor to finish the disk. Destroying it also destroys its contents.</p></div>
+</div>
+<div class="entry rim-entry" id="item-frozen-1k" data-alias="Замораживающий диск 1K">
+<a class="specimen" href="/play-assets/grechka/frozen-1k.png" aria-label="Open image — Freezing disk 1K"><img class="sprite" src="/play-assets/grechka/frozen-1k.png" alt="Freezing disk 1K" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">1,024 bytes · 63 types</span><h3><a href="#item-frozen-1k">Freezing disk 1K</a></h3><p>Combine a 1K cell, 10 steel and a quartz processor with 5 uranium and two gold processors. Food stays frozen even when you remove the disk and take it on a caravan.</p></div>
+</div>
+<div class="entry rim-entry" id="item-crafter-3" data-alias="Меха-крафтер Storage (T3)">
+<a class="specimen" href="/play-assets/grechka/crafter-3.png" aria-label="Open image — Mecha storage crafter (T3)"><img class="sprite" src="/play-assets/grechka/crafter-3.png" alt="Mecha storage crafter (T3)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">500 W · skill 12</span><h3><a href="#item-crafter-3">Mecha storage crafter (T3)</a></h3><p>Put up to four workstations around the crafter. It retrieves materials from the network and returns finished goods. Each cycle serves a single workstation before moving on to the next.</p></div>
+</div>
+</section>
+<section class="chapter" id="solar"><h2>Solar power</h2>
+<p>Every panel in the main line occupies 4×4 tiles. Pack up the previous panel for each upgrade. Keep backup power for the night until you reach S5.</p>
+<div class="entry rim-entry" id="item-solar-1" data-alias="Усиленная солнечная панель">
+<a class="specimen" href="/play-assets/grechka/solar-1.png" aria-label="Open image — Reinforced solar panel"><img class="sprite" src="/play-assets/grechka/solar-1.png" alt="Reinforced solar panel" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S1 · up to 6 kW</span><h3><a href="#item-solar-1">Reinforced solar panel</a></h3><p>Start with a packed standard solar panel. Add one T2 housing, two advanced components and eight improved solar cells. Output falls to zero at night.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-2" data-alias="Многослойная солнечная панель">
+<a class="specimen" href="/play-assets/grechka/solar-2.png" aria-label="Open image — Multilayer solar panel"><img class="sprite" src="/play-assets/grechka/solar-2.png" alt="Multilayer solar panel" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S2 · up to 18 kW</span><h3><a href="#item-solar-2">Multilayer solar panel</a></h3><p>Upgrade S1 with two advanced components, 16 improved solar cells and 20 plasteel. Peak output triples without taking up another tile.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-3" data-alias="Механитная солнечная панель">
+<a class="specimen" href="/play-assets/grechka/solar-3.png" aria-label="Open image — Mechanite solar panel"><img class="sprite" src="/play-assets/grechka/solar-3.png" alt="Mechanite solar panel" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S3 · up to 72 kW</span><h3><a href="#item-solar-3">Mechanite solar panel</a></h3><p>Add two mecha-components, 16 mechanite solar cells, 20 plasteel and 10 mechanites to S2. In full sunlight the new panel delivers four times the output of S2.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-4" data-alias="Механитная солнечная матрица">
+<a class="specimen" href="/play-assets/grechka/solar-4.png" aria-label="Open image — Mechanite solar array"><img class="sprite" src="/play-assets/grechka/solar-4.png" alt="Mechanite solar array" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S4 · up to 576 kW</span><h3><a href="#item-solar-4">Mechanite solar array</a></h3><p>The array takes S3, two mecha-components, 24 mechanite solar cells and 40 plasteel. It’s the last panel in the main line to stop generating at night.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-5" data-alias="Архо-солнечная панель">
+<a class="specimen" href="/play-assets/grechka/solar-5.png" aria-label="Open image — Archotech solar panel"><img class="sprite" src="/play-assets/grechka/solar-5.png" alt="Archotech solar panel" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S5 · up to 4,608 kW</span><h3><a href="#item-solar-5">Archotech solar panel</a></h3><p>Add two archotech components, 24 archotech solar cells, 30 plasteel and 10 archotech substrate to S4. Overnight the panel keeps a quarter of its output, or 1,152 kW.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-6" data-alias="Гречневое солнце">
+<a class="specimen" href="/play-assets/grechka/solar-6.png" aria-label="Open image — Grechka sun"><img class="sprite" src="/play-assets/grechka/solar-6.png" alt="Grechka sun" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S6 · 55,296 kW</span><h3><a href="#item-solar-6">Grechka sun</a></h3><p>The final upgrade uses S5, two Grechka components, 32 Grechka solar cells, 40 plasteel and 10 Grechka concentrate. Output stays at full power around the clock.</p></div>
+</div>
+</section>
+<section class="chapter" id="farming"><h2>Farming without sun lamps</h2>
+<p>Each unit occupies one tile. With power, plants grow without sun lamps or nutrient solution. Colonists still have to sow and harvest. Growth multipliers assume the same temperature and growing conditions.</p>
+<div class="entry rim-entry" id="item-farm-3" data-alias="Мехапоника (T3)">
+<a class="specimen" href="/play-assets/grechka/farm-3.png" aria-label="Open image — Mechaponics (T3)"><img class="sprite" src="/play-assets/grechka/farm-3.png" alt="Mechaponics (T3)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">500 W · growth ×5</span><h3><a href="#item-farm-3">Mechaponics (T3)</a></h3><p>Build it with a mecha-housing, two mecha-components, 30 plasteel and 10 mechanites. A power cut pauses growth without damaging the plant.</p></div>
+</div>
+<div class="entry rim-entry" id="item-farm-4" data-alias="Архопоника (T4)">
+<a class="specimen" href="/play-assets/grechka/farm-4.png" aria-label="Open image — Archo mechaponics (T4)"><img class="sprite" src="/play-assets/grechka/farm-4.png" alt="Archo mechaponics (T4)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">3,000 W · growth ×20</span><h3><a href="#item-farm-4">Archo mechaponics (T4)</a></h3><p>Pack up T3 and add two archotech components, 40 plasteel and six archotech substrate. You get four times the growth rate of T3 on the same tile, at six times the power draw.</p></div>
+</div>
+<div class="entry rim-entry" id="item-farm-5" data-alias="Гречкапоника (T5)">
+<a class="specimen" href="/play-assets/grechka/farm-5.png" aria-label="Open image — Grechka mechaponics (T5)"><img class="sprite" src="/play-assets/grechka/farm-5.png" alt="Grechka mechaponics (T5)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">10,000 W · growth ×50</span><h3><a href="#item-farm-5">Grechka mechaponics (T5)</a></h3><p>Combine a packed T4 with two Grechka components, 60 plasteel and eight Grechka concentrate. If mature crops sit unharvested, check the work priorities of your growers.</p></div>
+</div>
+</section>
+<section class="chapter" id="drones"><h2>Rescue and caravan drones</h2>
+<p>Each dock comes with its own drone. The wattage below refers to the dock. Travelling caravan drones convert food into energy. A full charge holds two units of nutrition and lasts one day.</p>
+<div class="entry rim-entry" id="item-rescue" data-alias="Дрон-МЧСник T1">
+<a class="specimen" href="/play-assets/grechka/rescue.png" aria-label="Open image — Rescue drone T1"><img class="sprite" src="/play-assets/grechka/rescue.png" alt="Rescue drone T1" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Dock · 250 W</span><h3><a href="#item-rescue">Rescue drone T1</a></h3><p>The dock takes 100 steel and three components. The drone puts out fires with foam and carries injured colonists to medical beds. Set aside beds for patients before its first call.</p></div>
+</div>
+<div class="entry rim-entry" id="item-caravan-1" data-alias="Караванный дрон T1">
+<a class="specimen" href="/play-assets/grechka/caravan-1.png" aria-label="Open image — Caravan drone T1"><img class="sprite" src="/play-assets/grechka/caravan-1.png" alt="Caravan drone T1" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">50 kg · 250 W dock</span><h3><a href="#item-caravan-1">Caravan drone T1</a></h3><p>Build the dock with 100 steel and three components. The drone hauls and recharges at home. On a caravan it carries 50 kg and stays paired with its dock.</p></div>
+</div>
+<div class="entry rim-entry" id="item-caravan-3" data-alias="Меха-караванный дрон (T3)">
+<a class="specimen" href="/play-assets/grechka/caravan-3.png" aria-label="Open image — Mecha caravan drone (T3)"><img class="sprite" src="/play-assets/grechka/caravan-3.png" alt="Mecha caravan drone (T3)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">150 kg · 650 W dock</span><h3><a href="#item-caravan-3">Mecha caravan drone (T3)</a></h3><p>The dock needs 150 steel, five components, one advanced component and 20 plasteel. One T3 has the capacity of three T1 drones while using a single drone’s daily food allowance.</p></div>
+</div>
+<div class="entry rim-entry" id="item-caravan-5" data-alias="Гречневый караванный дрон (T5)">
+<a class="specimen" href="/play-assets/grechka/caravan-5.png" aria-label="Open image — Grechka caravan drone (T5)"><img class="sprite" src="/play-assets/grechka/caravan-5.png" alt="Grechka caravan drone (T5)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">250 kg · 1,500 W dock</span><h3><a href="#item-caravan-5">Grechka caravan drone (T5)</a></h3><p>Use 200 steel, seven components, two advanced components and 40 plasteel for the dock. If the drone runs out of charge, it stops working but keeps its cargo.</p></div>
+</div>
+</section>
+<section class="chapter" id="gems"><h2>What to make with diamonds</h2>
+<p>Keep a rare monolith intact for a statue or saw it into gemstones. One sawn monolith yields enough diamonds for a throne and two lamps.</p>
+<div class="entry rim-entry" id="item-jewelers-bench" data-alias="Ювелирный верстак">
+<a class="specimen" href="/play-assets/grechka/jewelers-bench.png" aria-label="Open image — Jeweler&#x27;s bench"><img class="sprite" src="/play-assets/grechka/jewelers-bench.png" alt="Jeweler&#x27;s bench" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">3×1 · no electricity</span><h3><a href="#item-jewelers-bench">Jeweler&#x27;s bench</a></h3><p>Build the bench with 100 steel and 60 wood. After researching jewelcraft, set a colonist with Crafting 4 to work on the “Cut any gem” bill. Use the bill filter to select the stones you want.</p></div>
+</div>
+<div class="entry rim-entry" id="item-diamond" data-alias="Бриллиант">
+<a class="specimen" href="/play-assets/grechka/diamond.png" aria-label="Open image — Brilliant-cut diamond"><img class="sprite" src="/play-assets/grechka/diamond.png" alt="Brilliant-cut diamond" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Cutting · 1 to 1</span><h3><a href="#item-diamond">Brilliant-cut diamond</a></h3><p>One uncut diamond yields one brilliant-cut diamond. You can also cut rubies, sapphires, emeralds, amethysts and topazes. Monoliths have a separate bill at the bench.</p></div>
+</div>
+<div class="entry rim-entry" id="item-monolith" data-alias="Алмазный монолит">
+<a class="specimen" href="/play-assets/grechka/monolith.png" aria-label="Open image — Diamond monolith"><img class="sprite" src="/play-assets/grechka/monolith.png" alt="Diamond monolith" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Sawing · 30 diamonds</span><h3><a href="#item-monolith">Diamond monolith</a></h3><p>Look for a monolith on expeditions or buy one from a rare goods trader. Save the whole crystal for a statue. To furnish a throne room with seating and lamps, saw it at the jeweler’s bench.</p></div>
+</div>
+<div class="entry rim-entry" id="item-statue" data-alias="Алмазная статуя">
+<a class="specimen" href="/play-assets/grechka/statue.png" aria-label="Open image — Diamond statue"><img class="sprite" src="/play-assets/grechka/statue.png" alt="Diamond statue" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Beauty · 500</span><h3><a href="#item-statue">Diamond statue</a></h3><p>An artist carves this statue at the jeweler’s bench using one intact monolith and 80 gold. The finished sculpture weighs 55 kg. Leave room to install it.</p></div>
+</div>
+<div class="entry rim-entry" id="item-throne" data-alias="Алмазный трон">
+<a class="specimen" href="/play-assets/grechka/throne.png" aria-label="Open image — Diamond throne"><img class="sprite" src="/play-assets/grechka/throne.png" alt="Diamond throne" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Beauty · 140</span><h3><a href="#item-throne">Diamond throne</a></h3><p>Build it with 18 brilliant-cut diamonds, 80 gold, 20 cloth and 40 steel. With Royalty it counts as a grand throne and can be assigned to a titled colonist.</p></div>
+</div>
+<div class="entry rim-entry" id="item-lamp" data-alias="Алмазный светильник">
+<a class="specimen" href="/play-assets/grechka/lamp.png" aria-label="Open image — Diamond lamp"><img class="sprite" src="/play-assets/grechka/lamp.png" alt="Diamond lamp" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">20 W · beauty 65</span><h3><a href="#item-lamp">Diamond lamp</a></h3><p>Each lamp needs six brilliant-cut diamonds, 10 gold, 20 steel and one component. A batch of 30 diamonds leaves exactly 12 for two lamps once you’ve built the throne.</p></div>
+</div>
+</section>
+
+<p class="note">Recipes, stats and images come from the Grechka World mods for RimWorld 1.7. Values may change with mod updates.</p>
+<a class="back-index" href="#wiki">↑ Back to the index</a>
     </div>
   </div>
 </article>

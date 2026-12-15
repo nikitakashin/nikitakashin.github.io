@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Гречка для RimWorld 1.7 — сборка Grechka World из 113 модов</title>
-  <meta name="description" content="Где скачать сборку Сямыча для RimWorld 1.7, как собрать первый верстак T1 и подключить диски. Разбираю квесты, склад и автокрафт в Grechka World.">
+  <meta name="description" content="Скачать «Гречку» для RimWorld 1.7 и заглянуть в мини-вики Grechka World. Рецепты верстаков, диски, автокрафт, солнечные панели, фермы и дроны.">
   <link rel="canonical" href="https://nikitakashin.github.io/ru/rimworld-grechka-world/">
   <link rel="alternate" hreflang="ru" href="https://nikitakashin.github.io/ru/rimworld-grechka-world/">
   <link rel="alternate" hreflang="en" href="https://nikitakashin.github.io/en/rimworld-grechka-world/">
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="ru_RU">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="Гречка для RimWorld 1.7 — сборка Grechka World из 113 модов">
-  <meta property="og:description" content="Где скачать сборку Сямыча для RimWorld 1.7, как собрать первый верстак T1 и подключить диски. Разбираю квесты, склад и автокрафт в Grechka World.">
+  <meta property="og:description" content="Скачать «Гречку» для RimWorld 1.7 и заглянуть в мини-вики Grechka World. Рецепты верстаков, диски, автокрафт, солнечные панели, фермы и дроны.">
   <meta property="og:url" content="https://nikitakashin.github.io/ru/rimworld-grechka-world/">
   <meta property="og:image" content="https://nikitakashin.github.io/colony-share.png">
   <meta property="og:image:width" content="1200">
@@ -34,11 +34,12 @@
   "url": "https://nikitakashin.github.io/ru/rimworld-grechka-world/",
   "mainEntityOfPage": "https://nikitakashin.github.io/ru/rimworld-grechka-world/",
   "headline": "Гречка для RimWorld 1.7 — сборка Grechka World из 113 модов",
-  "description": "Где скачать сборку Сямыча для RimWorld 1.7, как собрать первый верстак T1 и подключить диски. Разбираю квесты, склад и автокрафт в Grechka World.",
+  "description": "Скачать «Гречку» для RimWorld 1.7 и заглянуть в мини-вики Grechka World. Рецепты верстаков, диски, автокрафт, солнечные панели, фермы и дроны.",
   "inLanguage": "ru",
   "isPartOf": {
     "@id": "https://nikitakashin.github.io/#site"
   },
+  "dateModified": "2026-12-15",
   "datePublished": "2026-12-15",
   "author": {
     "@type": "Person",
@@ -49,8 +50,10 @@
   "image": "https://nikitakashin.github.io/colony-share.png"
 }
   </script>
+  <link rel="stylesheet" href="/wiki.css">
+  <script defer src="/wiki.js"></script>
 </head>
-<body>
+<body class="wiki grechka">
 <header>
   <a class="logo" href="/#games" lang="ru"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M12 0h12l-8 10h10L5 28l6-13H2Z"/></svg>Сямыч Play</a>
   <nav class="language" aria-label="Язык"><span aria-current="page">RU</span><a lang="en" hreflang="en" href="/en/rimworld-grechka-world/">EN</a></nav>
@@ -63,28 +66,54 @@
       <h1>Grechka World</h1>
       <p class="lead">Как из шутки про кашу получилась сборка из 113 модов для RimWorld. Расскажу, куда уходит первая сотня стали и почему к складу придётся тянуть два кабеля.</p>
       <a class="action" href="https://t.me/syamich3912/823">Открыть пост с архивом ↗</a>
+      <a class="jump" href="#wiki">Мини-вики ↓</a>
     </div>
     <img src="/colony.svg" alt="" width="112" height="80">
   </div>
+  <section class="directory" id="wiki">
+    <div class="find">
+      <h2>Справочник колонии</h2>
+      <div class="lookup" hidden>
+        <input type="search" aria-label="Поиск по мини-вики" placeholder="Например, диск 1K или караван" autocomplete="off" aria-controls="matches">
+        <div id="matches" aria-live="polite" hidden></div>
+      </div>
+    </div>
+    <div class="featured"><a href="#workbenches"><img class="sprite " src="/play-assets/grechka/bench-1.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Верстаки T1–T5</span></a>
+<a href="#storage-network"><img class="sprite " src="/play-assets/grechka/controller.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Склад и диски</span></a>
+<a href="#solar"><img class="sprite " src="/play-assets/grechka/solar-1.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Солнечные панели</span></a>
+<a href="#farming"><img class="sprite " src="/play-assets/grechka/farm-3.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Фермы</span></a>
+<a href="#drones"><img class="sprite " src="/play-assets/grechka/rescue.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Дроны</span></a>
+<a href="#gems"><img class="sprite " src="/play-assets/grechka/jewelers-bench.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Алмазы</span></a>
+</div>
+  </section>
   <div class="read">
-    <nav aria-label="Содержание">
-      <p class="label"><span class="dot"></span>В статье</p>
-      <a href="#download">Где скачать «Гречку»</a>
-<a href="#story">При чём тут гречка</a>
-<a href="#start">На что потратить первые 100 стали</a>
-<a href="#storage">Почему склад не видит диск</a>
-<a href="#next">Что строить после мастерской</a>
+    <nav class="contents" aria-label="Содержание">
+      <a class="label" href="#wiki"><span class="dot"></span>Мини-вики ↑</a>
+      <a href="#download">Скачивание</a>
+<a href="#story">История «Гречки»</a>
+<a href="#start">Первые 100 стали</a>
+<a href="#storage">Подключение диска</a>
+<a href="#next">После мастерской</a>
+<a href="#workbenches">Верстаки T1–T5</a>
+<a href="#storage-network">Склад и диски</a>
+<a href="#solar">Солнечные панели</a>
+<a href="#farming">Фермы</a>
+<a href="#drones">Дроны</a>
+<a href="#gems">Алмазы</a>
+
     </nav>
     <div class="prose">
-<h2 id="download">Где скачать «Гречку»</h2>
+<section class="chapter" id="download"><h2>Где скачать «Гречку»</h2>
 <p>В <a href="https://t.me/syamich3912/823">посте в Telegram</a> две ссылки. Для игры со всей сборкой нажми на вторую, в строке про 113 модов. Она ведёт к сообщению с архивом в чате.</p>
 <p>Первая ссылка ведёт на <a href="https://github.com/nikitakashin/syamich-grechka-mod">GitHub</a>. Там лежат мои моды и <a href="https://github.com/nikitakashin/syamich-grechka-mod/tree/main/profiles/GrechkaWorld">профиль Grechka World</a>. В файле ModsConfig.xml можно сверить порядок загрузки. В профиле включены Royalty, Ideology и Biotech. Проверь свои дополнения перед запуском.</p>
 <p class="note">Поставь сборку отдельно и начни с новой колонии. Если хочешь попробовать её на старой, сначала сделай копию сохранения и своего ModsConfig.xml. В ZIP с исходниками GitHub нет готовых DLL и сторонних модов.</p>
-<h2 id="story">При чём тут гречка</h2>
+</section>
+<section class="chapter" id="story"><h2>При чём тут гречка</h2>
 <p>Когда я придумывал название для аддона к IndustrialCraft, мне хотелось назвать его в честь себя. Фамилия у меня Кашин. Каша. А какая каша мне нравится? Гречка.</p>
 <p>Так в Minecraft появилась гречка, которую я зачем-то поселил в речке. Добываешь её лопатой, смешиваешь с ураном и получаешь топливо. <a href="https://t.me/syamich3912/822">Эту историю я рассказывал в Telegram</a>.</p>
 <p>Спустя десять с лишним лет я снова занялся «Гречкой», уже в RimWorld. Из технического Minecraft я особенно хотел перенести один момент. Ты только что вручную собрал очередной компонент, посмотрел на следующий рецепт и понял, что теперь их нужно сорок. Пора строить завод.</p>
-<h2 id="start">На что потратить первые 100 стали</h2>
+</section>
+<section class="chapter" id="start"><h2>На что потратить первые 100 стали</h2>
 <p>Открой книгу Grechka World. Первые две цели проверяют запас в 40 и 80 единиц стали. Можно копать, торговать или использовать стартовые запасы. Книга оставляет всё в колонии, поэтому те же 40 засчитаются и в следующем задании.</p>
 <ol>
 <li>Доведи запас до 80 и забери награду за вторую цель — четыре обычных компонента. Параллельно добудь ещё 20 стали.</li>
@@ -92,12 +121,163 @@
 <li>Оставшиеся 60 стали и два компонента вместе с корпусом потрать на сборочный верстак T1. Теперь можно делать компоненты сериями.</li>
 </ol>
 <p>Задание на 30 риса я вынес в отдельную ветку. Если первый урожай ещё не созрел, мастерскую уже можно строить.</p>
-<h2 id="storage">Почему склад не видит диск</h2>
+</section>
+<section class="chapter" id="storage"><h2>Почему склад не видит диск</h2>
 <p>У Grechka Storage две сети. Подземный кварцевый кабель передаёт сигнал. Электричество нужно подвести отдельно. Поставь контроллер и дисковый блок 1×1, соедини их и установи диск через контроллер. Положи на склад две разные вещи и проверь, что обе достаются обратно.</p>
 <p>У диска два ограничения. За объём отвечает размер диска, а под разные типы вещей есть 63 места. Если сталь всё ещё принимается, а новый вид предметов уже нет, проверь счётчик типов. В таком случае поможет ещё один диск.</p>
 <p>Когда дойдёшь до автокрафта, поставь крафтер рядом со станками. Он обходит их по очереди. Если четыре станка ждут одного исполнителя, для параллельной работы понадобится ещё один крафтер. Уровень крафтера влияет на скорость работы, а производственные бонусы зависят от самого станка.</p>
-<h2 id="next">Что строить после мастерской</h2>
+</section>
+<section class="chapter" id="next"><h2>Что строить после мастерской</h2>
 <p>Мне нравится оставлять место рядом с мастерской под следующие четыре уровня промышленности. Но можно свернуть в другую ветку. В Grechka Drones есть спасательные и караванные дроны, в Grechka Treasures — самоцветы и ювелирное дело. Всё это удобно пробовать, когда запас компонентов уже пополняется сам.</p>
+</section>
+<section class="chapter" id="workbenches"><h2>Сборочные верстаки</h2>
+<p>Все пять верстаков занимают 3×1 клетки. Оставь место для рабочего и заранее проложи питание для T2. Здесь и дальше указаны базовые затраты до бонусов производства.</p>
+<div class="entry rim-entry" id="item-bench-1" data-alias="Basic assembly bench">
+<a class="specimen" href="/play-assets/grechka/bench-1.png" aria-label="Открыть изображение — Базовый сборочный верстак"><img class="sprite" src="/play-assets/grechka/bench-1.png" alt="Базовый сборочный верстак" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T1 · без электричества</span><h3><a href="#item-bench-1">Базовый сборочный верстак</a></h3><p>Первая полезная серия даёт пять компонентов за 60 стали. Нужен мастер с ремеслом 4. Если хочешь сразу запустить серию, запасись 160 единицами стали с учётом постройки верстака и корпуса.</p></div>
+</div>
+<div class="entry rim-entry" id="item-bench-2" data-alias="Advanced assembly bench">
+<a class="specimen" href="/play-assets/grechka/bench-2.png" aria-label="Открыть изображение — Продвинутый сборочный верстак"><img class="sprite" src="/play-assets/grechka/bench-2.png" alt="Продвинутый сборочный верстак" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T2 · 350 Вт · скорость ×2</span><h3><a href="#item-bench-2">Продвинутый сборочный верстак</a></h3><p>Подготовь корпус T2, 60 стали, два обычных и два продвинутых компонента. Сам корпус делается на T1 из базового корпуса, 20 стали, 10 пластали и ещё двух продвинутых компонентов.</p></div>
+</div>
+<div class="entry rim-entry" id="item-bench-3" data-alias="Mecha workbench (T3)">
+<a class="specimen" href="/play-assets/grechka/bench-3.png" aria-label="Открыть изображение — Меха-верстак (T3)"><img class="sprite" src="/play-assets/grechka/bench-3.png" alt="Меха-верстак (T3)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T3 · 840 Вт · скорость ×5</span><h3><a href="#item-bench-3">Меха-верстак (T3)</a></h3><p>На постройку уходят меха-корпус, два меха-компонента, 40 пластали и 10 урана. На обычной продукции бонус выпуска в 20% накапливается от партии к партии.</p></div>
+</div>
+<div class="entry rim-entry" id="item-bench-4" data-alias="Archo workbench (T4)">
+<a class="specimen" href="/play-assets/grechka/bench-4.png" aria-label="Открыть изображение — Архо-верстак (T4)"><img class="sprite" src="/play-assets/grechka/bench-4.png" alt="Архо-верстак (T4)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T4 · 2 800 Вт · скорость ×15</span><h3><a href="#item-bench-4">Архо-верстак (T4)</a></h3><p>Нужны архо-корпус, два архо-компонента и 60 пластали. На подходящих рецептах расход сырья падает на 35%, а выход растёт на 50%. Здесь выгодно готовить материалы для пятого уровня.</p></div>
+</div>
+<div class="entry rim-entry" id="item-bench-5" data-alias="Grechka workbench (T5)">
+<a class="specimen" href="/play-assets/grechka/bench-5.png" aria-label="Открыть изображение — Гречневый верстак (T5)"><img class="sprite" src="/play-assets/grechka/bench-5.png" alt="Гречневый верстак (T5)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">T5 · 11 200 Вт · скорость ×60</span><h3><a href="#item-bench-5">Гречневый верстак (T5)</a></h3><p>Для постройки нужны гречневый корпус, два гречневых компонента и 80 пластали. Обычные изделия выходят в двойном количестве. Один такой верстак потребляет столько же энергии, сколько четыре T4.</p></div>
+</div>
+</section>
+<section class="chapter" id="storage-network"><h2>Склад и автокрафт</h2>
+<p>Для первой сети хватит контроллера и дискового блока с одним диском. Заложи 520 Вт на оба устройства. Если добавишь крафтер T3, потребуется уже 1 020 Вт.</p>
+<h3>Питание сети</h3>
+<div class="power" hidden>
+<div class="power-head"><span>Один контроллер · 400 Вт</span><output aria-live="polite">520 Вт</output></div>
+<label><img class="sprite" src="/play-assets/grechka/rack.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Дисковые блоки · 120 Вт</span><input type="range" min="1" max="10" value="1" data-watts="120"><output>1</output></label>
+<label><img class="sprite" src="/play-assets/grechka/crafter-3.png" alt="" width="48" height="48" loading="lazy" decoding="async"><span>Крафтеры T3 · 500 Вт</span><input type="range" min="0" max="10" value="0" data-watts="500"><output>0</output></label>
+</div>
+<p>Считаем только контроллер, дисковые блоки и крафтеры. Потребление подключённых станков прибавляй отдельно.</p>
+<div class="entry rim-entry" id="item-processor" data-alias="Quartz processor">
+<a class="specimen" href="/play-assets/grechka/processor.png" aria-label="Открыть изображение — Кварцевый процессор"><img class="sprite" src="/play-assets/grechka/processor.png" alt="Кварцевый процессор" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Выход · 2 шт.</span><h3><a href="#item-processor">Кварцевый процессор</a></h3><p>Соедини печатную кварцевую схему, печатный кремниевый элемент и обычный компонент. Пары процессоров хватит на ячейку памяти 1K и сборку диска из этой ячейки.</p></div>
+</div>
+<div class="entry rim-entry" id="item-controller" data-alias="Storage controller">
+<a class="specimen" href="/play-assets/grechka/controller.png" aria-label="Открыть изображение — Контроллер Storage"><img class="sprite" src="/play-assets/grechka/controller.png" alt="Контроллер Storage" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">1×1 · 400 Вт</span><h3><a href="#item-controller">Контроллер Storage</a></h3><p>Подключи контроллер к электросети и отдельным кварцевым кабелем к дисковому блоку. Вкладки обычных и морозильных дисков позволяют по-разному настроить фильтры и приоритет.</p></div>
+</div>
+<div class="entry rim-entry" id="item-rack" data-alias="Storage disk rack">
+<a class="specimen" href="/play-assets/grechka/rack.png" aria-label="Открыть изображение — Дисковый блок Storage"><img class="sprite" src="/play-assets/grechka/rack.png" alt="Дисковый блок Storage" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">10 дисков · 120 Вт</span><h3><a href="#item-rack">Дисковый блок Storage</a></h3><p>На блок нужны 60 стали, продвинутый компонент, два кварцевых процессора, по одному серебряному и золотому. При переносе диски остаются внутри. При разборке их можно забрать целыми.</p></div>
+</div>
+<div class="entry rim-entry" id="item-disk-1k" data-alias="Storage disk 1K">
+<a class="specimen" href="/play-assets/grechka/disk-1k.png" aria-label="Открыть изображение — Диск хранения 1K"><img class="sprite" src="/play-assets/grechka/disk-1k.png" alt="Диск хранения 1K" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">1 024 байта · 63 типа</span><h3><a href="#item-disk-1k">Диск хранения 1K</a></h3><p>Собери ячейку 1K из 10 стали, кварцевого и серебряного процессоров. Добавь ещё 10 стали и кварцевый процессор, чтобы получить диск. Если диск уничтожен, вещи внутри пропадут.</p></div>
+</div>
+<div class="entry rim-entry" id="item-frozen-1k" data-alias="Freezing disk 1K">
+<a class="specimen" href="/play-assets/grechka/frozen-1k.png" aria-label="Открыть изображение — Замораживающий диск 1K"><img class="sprite" src="/play-assets/grechka/frozen-1k.png" alt="Замораживающий диск 1K" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">1 024 байта · 63 типа</span><h3><a href="#item-frozen-1k">Замораживающий диск 1K</a></h3><p>К ячейке 1K, 10 стали и кварцевому процессору добавь 5 урана и два золотых процессора. Еда останется замороженной, даже если вынуть диск из сети и взять его в караван.</p></div>
+</div>
+<div class="entry rim-entry" id="item-crafter-3" data-alias="Mecha storage crafter (T3)">
+<a class="specimen" href="/play-assets/grechka/crafter-3.png" aria-label="Открыть изображение — Меха-крафтер Storage (T3)"><img class="sprite" src="/play-assets/grechka/crafter-3.png" alt="Меха-крафтер Storage (T3)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">500 Вт · навык 12</span><h3><a href="#item-crafter-3">Меха-крафтер Storage (T3)</a></h3><p>Размести до четырёх станков вокруг крафтера. Он сам достаёт сырьё из сети и возвращает готовые вещи. За один цикл работает с одним станком, затем переходит к следующему.</p></div>
+</div>
+</section>
+<section class="chapter" id="solar"><h2>Солнечная энергетика</h2>
+<p>В основной ветке все панели занимают 4×4 клетки. Для каждого улучшения упакуй предыдущую панель. До S5 стоит иметь резерв энергии на ночь.</p>
+<div class="entry rim-entry" id="item-solar-1" data-alias="Reinforced solar panel">
+<a class="specimen" href="/play-assets/grechka/solar-1.png" aria-label="Открыть изображение — Усиленная солнечная панель"><img class="sprite" src="/play-assets/grechka/solar-1.png" alt="Усиленная солнечная панель" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S1 · до 6 кВт</span><h3><a href="#item-solar-1">Усиленная солнечная панель</a></h3><p>Начни с упакованной обычной солнечной панели. К ней нужны корпус T2, два продвинутых компонента и восемь улучшенных фотоэлементов. Ночью выработка падает до нуля.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-2" data-alias="Multilayer solar panel">
+<a class="specimen" href="/play-assets/grechka/solar-2.png" aria-label="Открыть изображение — Многослойная солнечная панель"><img class="sprite" src="/play-assets/grechka/solar-2.png" alt="Многослойная солнечная панель" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S2 · до 18 кВт</span><h3><a href="#item-solar-2">Многослойная солнечная панель</a></h3><p>Добавь к S1 два продвинутых компонента, 16 улучшенных фотоэлементов и 20 пластали. На той же площади получишь втрое больше мощности в солнечный день.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-3" data-alias="Mechanite solar panel">
+<a class="specimen" href="/play-assets/grechka/solar-3.png" aria-label="Открыть изображение — Механитная солнечная панель"><img class="sprite" src="/play-assets/grechka/solar-3.png" alt="Механитная солнечная панель" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S3 · до 72 кВт</span><h3><a href="#item-solar-3">Механитная солнечная панель</a></h3><p>Помимо S2 запасись двумя меха-компонентами, 16 механитными фотоэлементами, 20 пластали и 10 механитами. При полном освещении панель выдаёт вчетверо больше S2.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-4" data-alias="Mechanite solar array">
+<a class="specimen" href="/play-assets/grechka/solar-4.png" aria-label="Открыть изображение — Механитная солнечная матрица"><img class="sprite" src="/play-assets/grechka/solar-4.png" alt="Механитная солнечная матрица" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S4 · до 576 кВт</span><h3><a href="#item-solar-4">Механитная солнечная матрица</a></h3><p>На матрицу понадобятся S3, два меха-компонента, 24 механитных фотоэлемента и 40 пластали. Это последняя панель в основной ветке, которая полностью выключается ночью.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-5" data-alias="Archotech solar panel">
+<a class="specimen" href="/play-assets/grechka/solar-5.png" aria-label="Открыть изображение — Архо-солнечная панель"><img class="sprite" src="/play-assets/grechka/solar-5.png" alt="Архо-солнечная панель" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S5 · до 4 608 кВт</span><h3><a href="#item-solar-5">Архо-солнечная панель</a></h3><p>К S4 добавь два архо-компонента, 24 архо-фотоэлемента, 30 пластали и 10 архо-субстрата. Ночью останется четверть мощности, то есть 1 152 кВт.</p></div>
+</div>
+<div class="entry rim-entry" id="item-solar-6" data-alias="Grechka sun">
+<a class="specimen" href="/play-assets/grechka/solar-6.png" aria-label="Открыть изображение — Гречневое солнце"><img class="sprite" src="/play-assets/grechka/solar-6.png" alt="Гречневое солнце" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">S6 · 55 296 кВт</span><h3><a href="#item-solar-6">Гречневое солнце</a></h3><p>Последнее улучшение требует S5, два гречневых компонента, 32 гречневых фотоэлемента, 40 пластали и 10 гречневого концентрата. Мощность держится на максимуме круглые сутки.</p></div>
+</div>
+</section>
+<section class="chapter" id="farming"><h2>Ферма без ламп</h2>
+<p>Каждая установка занимает одну клетку. Растениям хватает электричества вместо ламп и питательного раствора. Сеют и собирают урожай по-прежнему колонисты. Множители роста даны при одинаковой температуре и прочих условиях.</p>
+<div class="entry rim-entry" id="item-farm-3" data-alias="Mechaponics (T3)">
+<a class="specimen" href="/play-assets/grechka/farm-3.png" aria-label="Открыть изображение — Мехапоника (T3)"><img class="sprite" src="/play-assets/grechka/farm-3.png" alt="Мехапоника (T3)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">500 Вт · рост ×5</span><h3><a href="#item-farm-3">Мехапоника (T3)</a></h3><p>Понадобятся меха-корпус, два меха-компонента, 30 пластали и 10 механитов. При отключении электричества рост остановится. Само отключение растение не повредит.</p></div>
+</div>
+<div class="entry rim-entry" id="item-farm-4" data-alias="Archo mechaponics (T4)">
+<a class="specimen" href="/play-assets/grechka/farm-4.png" aria-label="Открыть изображение — Архопоника (T4)"><img class="sprite" src="/play-assets/grechka/farm-4.png" alt="Архопоника (T4)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">3 000 Вт · рост ×20</span><h3><a href="#item-farm-4">Архопоника (T4)</a></h3><p>Упакуй T3 и добавь два архо-компонента, 40 пластали и шесть единиц архо-субстрата. На одной клетке рост ускорится вчетверо относительно T3, а потребление энергии вырастет в шесть раз.</p></div>
+</div>
+<div class="entry rim-entry" id="item-farm-5" data-alias="Grechka mechaponics (T5)">
+<a class="specimen" href="/play-assets/grechka/farm-5.png" aria-label="Открыть изображение — Гречкапоника (T5)"><img class="sprite" src="/play-assets/grechka/farm-5.png" alt="Гречкапоника (T5)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">10 000 Вт · рост ×50</span><h3><a href="#item-farm-5">Гречкапоника (T5)</a></h3><p>К упакованной T4 добавь два гречневых компонента, 60 пластали и восемь единиц гречневого концентрата. Если урожай простаивает, проверь приоритет работ у растениеводов.</p></div>
+</div>
+</section>
+<section class="chapter" id="drones"><h2>Спасение и караваны</h2>
+<p>Дрон входит в комплект дока. Мощность в карточках относится к доку. В дороге караванные дроны получают энергию из еды. Полного заряда в две единицы питательности хватает на сутки.</p>
+<div class="entry rim-entry" id="item-rescue" data-alias="Rescue drone T1">
+<a class="specimen" href="/play-assets/grechka/rescue.png" aria-label="Открыть изображение — Дрон-МЧСник T1"><img class="sprite" src="/play-assets/grechka/rescue.png" alt="Дрон-МЧСник T1" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Док · 250 Вт</span><h3><a href="#item-rescue">Дрон-МЧСник T1</a></h3><p>На док нужны 100 стали и три компонента. Дрон тушит огонь пеной и переносит раненых колонистов в медицинские кровати. До первого вылета подготовь место для пациентов.</p></div>
+</div>
+<div class="entry rim-entry" id="item-caravan-1" data-alias="Caravan drone T1">
+<a class="specimen" href="/play-assets/grechka/caravan-1.png" aria-label="Открыть изображение — Караванный дрон T1"><img class="sprite" src="/play-assets/grechka/caravan-1.png" alt="Караванный дрон T1" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">50 кг · док 250 Вт</span><h3><a href="#item-caravan-1">Караванный дрон T1</a></h3><p>Собери док из 100 стали и трёх компонентов. Дома дрон носит вещи и заряжается на станции. В караване он берёт 50 кг груза и сохраняет связь со своим доком.</p></div>
+</div>
+<div class="entry rim-entry" id="item-caravan-3" data-alias="Mecha caravan drone (T3)">
+<a class="specimen" href="/play-assets/grechka/caravan-3.png" aria-label="Открыть изображение — Меха-караванный дрон (T3)"><img class="sprite" src="/play-assets/grechka/caravan-3.png" alt="Меха-караванный дрон (T3)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">150 кг · док 650 Вт</span><h3><a href="#item-caravan-3">Меха-караванный дрон (T3)</a></h3><p>Док требует 150 стали, пять обычных компонентов, один продвинутый и 20 пластали. По грузоподъёмности один T3 заменяет три дрона T1. Расход еды за сутки при этом такой же, как у одного T1.</p></div>
+</div>
+<div class="entry rim-entry" id="item-caravan-5" data-alias="Grechka caravan drone (T5)">
+<a class="specimen" href="/play-assets/grechka/caravan-5.png" aria-label="Открыть изображение — Гречневый караванный дрон (T5)"><img class="sprite" src="/play-assets/grechka/caravan-5.png" alt="Гречневый караванный дрон (T5)" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">250 кг · док 1 500 Вт</span><h3><a href="#item-caravan-5">Гречневый караванный дрон (T5)</a></h3><p>На док уходят 200 стали, семь обычных и два продвинутых компонента, 40 пластали. Если заряд закончится, дрон остановит обычную работу и сохранит груз.</p></div>
+</div>
+</section>
+<section class="chapter" id="gems"><h2>Что сделать из алмаза</h2>
+<p>Редкий монолит можно оставить целым для статуи или распилить. После распила камней хватит на трон и два светильника.</p>
+<div class="entry rim-entry" id="item-jewelers-bench" data-alias="Jeweler&#x27;s bench">
+<a class="specimen" href="/play-assets/grechka/jewelers-bench.png" aria-label="Открыть изображение — Ювелирный верстак"><img class="sprite" src="/play-assets/grechka/jewelers-bench.png" alt="Ювелирный верстак" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">3×1 · без электричества</span><h3><a href="#item-jewelers-bench">Ювелирный верстак</a></h3><p>Построй верстак из 100 стали и 60 древесины. После исследования ювелирного дела назначь огранку любых камней мастеру с ремеслом 4. В фильтре задания можно выбрать нужные виды.</p></div>
+</div>
+<div class="entry rim-entry" id="item-diamond" data-alias="Brilliant-cut diamond">
+<a class="specimen" href="/play-assets/grechka/diamond.png" aria-label="Открыть изображение — Бриллиант"><img class="sprite" src="/play-assets/grechka/diamond.png" alt="Бриллиант" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Огранка · 1 к 1</span><h3><a href="#item-diamond">Бриллиант</a></h3><p>Один необработанный алмаз даёт один бриллиант. В обычной огранке также доступны рубины, сапфиры, изумруды, аметисты и топазы. Для монолитов на верстаке есть отдельное задание.</p></div>
+</div>
+<div class="entry rim-entry" id="item-monolith" data-alias="Diamond monolith">
+<a class="specimen" href="/play-assets/grechka/monolith.png" aria-label="Открыть изображение — Алмазный монолит"><img class="sprite" src="/play-assets/grechka/monolith.png" alt="Алмазный монолит" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Распил · 30 бриллиантов</span><h3><a href="#item-monolith">Алмазный монолит</a></h3><p>Ищи монолит в экспедициях или у торговцев редкостями. Если хочешь украсить зал статуей, сохрани кристалл целым. Для трона и освещения выбирай распил на ювелирном верстаке.</p></div>
+</div>
+<div class="entry rim-entry" id="item-statue" data-alias="Diamond statue">
+<a class="specimen" href="/play-assets/grechka/statue.png" aria-label="Открыть изображение — Алмазная статуя"><img class="sprite" src="/play-assets/grechka/statue.png" alt="Алмазная статуя" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Красота · 500</span><h3><a href="#item-statue">Алмазная статуя</a></h3><p>На ювелирном верстаке художник вырезает статую из одного цельного монолита и 80 золота. Готовая скульптура весит 55 кг. Оставь место для установки.</p></div>
+</div>
+<div class="entry rim-entry" id="item-throne" data-alias="Diamond throne">
+<a class="specimen" href="/play-assets/grechka/throne.png" aria-label="Открыть изображение — Алмазный трон"><img class="sprite" src="/play-assets/grechka/throne.png" alt="Алмазный трон" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">Красота · 140</span><h3><a href="#item-throne">Алмазный трон</a></h3><p>На трон нужны 18 бриллиантов, 80 золота, 20 ткани и 40 стали. С дополнением Royalty он считается великим троном. Его можно закрепить за титулованным колонистом.</p></div>
+</div>
+<div class="entry rim-entry" id="item-lamp" data-alias="Diamond lamp">
+<a class="specimen" href="/play-assets/grechka/lamp.png" aria-label="Открыть изображение — Алмазный светильник"><img class="sprite" src="/play-assets/grechka/lamp.png" alt="Алмазный светильник" width="48" height="48" loading="lazy" decoding="async"></a>
+<div><span class="stat">20 Вт · красота 65</span><h3><a href="#item-lamp">Алмазный светильник</a></h3><p>Для одного светильника подготовь шесть бриллиантов, 10 золота, 20 стали и обычный компонент. После постройки трона из партии в 30 бриллиантов останется ровно 12 на пару светильников.</p></div>
+</div>
+</section>
+
+<p class="note">Рецепты, характеристики и изображения взяты из модов Grechka World для RimWorld 1.7. Значения могут меняться при обновлении модов.</p>
+<a class="back-index" href="#wiki">↑ К справочнику</a>
     </div>
   </div>
 </article>

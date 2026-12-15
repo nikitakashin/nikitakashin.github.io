@@ -22,10 +22,10 @@
 
 Я хотел поиграть в скайблок и в итоге сам собрал его для ATM11. С RimWorld вышло ещё интереснее. Всё началось с гречки, которую я когда-то добывал лопатой в Minecraft.
 
-- [Гречка для RimWorld 1.7 — сборка Grechka World из 113 модов](https://nikitakashin.github.io/ru/rimworld-grechka-world/index.md)
-- [Grechka World for RimWorld 1.7 — a 113-mod colony pack](https://nikitakashin.github.io/en/rimworld-grechka-world/index.md)
-- [ATM11 To the Sky by Сямыч — скайблок для Minecraft 26.1.2](https://nikitakashin.github.io/ru/atm11-to-the-sky/index.md)
-- [ATM11 To the Sky by Syamich — Minecraft 26.1.2 Skyblock guide](https://nikitakashin.github.io/en/atm11-to-the-sky/index.md)
+- [Гречка для RimWorld 1.7 — сборка Grechka World из 113 модов](https://nikitakashin.github.io/ru/rimworld-grechka-world/index.md) — мини-вики с 30 предметами и постройками.
+- [Grechka World for RimWorld 1.7 — a 113-mod colony pack](https://nikitakashin.github.io/en/rimworld-grechka-world/index.md) — illustrated guide to 30 items and buildings.
+- [ATM11 To the Sky by Сямыч — скайблок для Minecraft 26.1.2](https://nikitakashin.github.io/ru/atm11-to-the-sky/index.md) — мини-вики с 23 рецептами и шансами сита.
+- [ATM11 To the Sky by Syamich — Minecraft 26.1.2 Skyblock guide](https://nikitakashin.github.io/en/atm11-to-the-sky/index.md) — 23 illustrated recipes and sieve drop rates.
 
 ## Моя музыка
 
