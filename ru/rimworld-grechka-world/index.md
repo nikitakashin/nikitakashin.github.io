@@ -8,7 +8,7 @@
 
 ## Где скачать «Гречку»
 
-В [посте в Telegram](https://t.me/syamich3912/823) две ссылки. Для игры со всей сборкой нажми на вторую, в строке про 113 модов. Она ведёт к сообщению с архивом в чате. Telegram может попросить войти или вступить в чат.
+В [посте в Telegram](https://t.me/syamich3912/823) две ссылки. Для игры со всей сборкой нажми на вторую, в строке про 113 модов. Она ведёт к сообщению с архивом в чате.
 
 Первая ссылка ведёт на [GitHub](https://github.com/nikitakashin/syamich-grechka-mod). Там лежат мои моды и [профиль Grechka World](https://github.com/nikitakashin/syamich-grechka-mod/tree/main/profiles/GrechkaWorld). В файле ModsConfig.xml можно сверить порядок загрузки. В профиле включены Royalty, Ideology и Biotech. Проверь свои дополнения перед запуском.
 

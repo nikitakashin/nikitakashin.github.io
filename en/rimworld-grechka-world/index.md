@@ -8,7 +8,7 @@ How a joke about porridge turned into a 113-mod RimWorld pack. Here’s where yo
 
 ## Where to get the modpack
 
-There are two links in [my Telegram post](https://t.me/syamich3912/823). For the full pack, follow the second one, on the line that mentions 113 mods. It opens the message with the archive in a group chat. Telegram may ask you to sign in or join the group.
+There are two links in [my Telegram post](https://t.me/syamich3912/823). For the full pack, follow the second one, on the line that mentions 113 mods. It opens the message with the archive in a group chat.
 
 The first link takes you to [my source code on GitHub](https://github.com/nikitakashin/syamich-grechka-mod). You can check the load order in ModsConfig.xml in the [Grechka World profile](https://github.com/nikitakashin/syamich-grechka-mod/tree/main/profiles/GrechkaWorld). That profile has Royalty, Ideology and Biotech enabled. Check your expansions before starting.
 

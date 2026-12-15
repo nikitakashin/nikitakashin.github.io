@@ -8,7 +8,7 @@ I loved starting ATM10 To the Sky with one tree above the void. I wanted that sa
 
 ATM11 To the Sky by Сямыч is my unofficial take on All the Mods 11 0.16.0-beta for Minecraft Java 26.1.2 and NeoForge 26.1.2.130. You can still explore structures and mine ore in a regular world. On the island, even your first diamonds come through a sieve.
 
-> There’s no public download yet. These recipes are specific to my pack and may differ from stock ATM11.
+> [Download the ZIP on Telegram](https://t.me/c/2058021575/1363). It includes installation instructions in English and Russian. These recipes are specific to my pack and may differ from stock ATM11.
 
 For a manual install, create a separate Minecraft Java 26.1.2 instance with NeoForge 26.1.2.130 and 64-bit Java 25. Allocate at least 6 GB of RAM. Launch the empty instance once, then quit.
 
