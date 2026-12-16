@@ -2,17 +2,21 @@
 
 [Сямыч Play](https://www.youtube.com/@Syamich) · [English](https://nikitakashin.github.io/en/atm11-to-the-sky/index.md)
 
-Мне так понравилась ATM10 To the Sky, что в следующей сборке я тоже захотел начать с одного дерева над пустотой. Вот как я переделал путь от первого сита до четырёх слитков Unobtainium.
+Minecraft Java 26.1.2 · v1.1.0
+
+Начни с дуба над пустотой и дойди до звезды ATM. Для своей сборки я сделал мод All the Upgrades. Он добавляет 16 предметов для сит, машин, генераторов и хранилищ.
 
 ## Как установить сборку
 
 ATM11 To the Sky by Сямыч — моя неофициальная версия All the Mods 11 0.16.0-beta для Minecraft Java 26.1.2 и NeoForge 26.1.2.130. В обычном мире можно искать руду и исследовать структуры. На острове даже за алмазами придётся идти к ситу.
 
-> [Скачать архив в Telegram](https://t.me/c/2058021575/1363). Внутри есть инструкции на русском и английском. Рецепты ниже относятся к моей сборке. В стандартной ATM11 они могут отличаться.
+> [Выбери выпуск в Telegram](https://t.me/syamich3912/835). Для новой игры скачай полный архив и открой INSTALL-RU.txt. Для обновления смотри инструкцию ниже.
 
 Для ручной установки создай отдельный экземпляр Minecraft Java 26.1.2 с NeoForge 26.1.2.130 и 64-битной Java 25. Выдели игре хотя бы 6 ГБ памяти. Один раз запусти пустой экземпляр и закрой игру.
 
 В папку игры скопируй содержимое каталога minecraft из архива. Проверь, что mods, config и kubegroovy лежат рядом. Все моды уже в комплекте. Смешивать их с другой установкой ATM11 не стоит.
+
+Если играешь на сборке от 15 декабря, начни с резервной копии своего мира. Закрой игру, открой UPDATE-RU.txt и объедини папки из архива со своими. Если ставил All the Upgrades отдельно, оставь в mods только один JAR этого мода.
 
 ## Один дуб и запасной саженец
 
@@ -455,6 +459,348 @@ Budding Diamond | 900 мБ | 1
 - **14 × Allthemodium Block** — Это 126 слитков, или 1 134 самородка. Направь добычу из сита сразу в два последовательных крафта 3×3.
 - **10 × Crystaltine Block** — Слитки собираются на столе Elite или выше. Оставь запас звёзд Незера ещё и на два звёздных блока в нижней части рисунка.
 - **5 × Ultimate Control Circuit** — Для линии Mekanism просеивай гравий ради осмия и меди. Дальше понадобятся металлургический инфузер и цепочка сплавов вплоть до атомного.
+
+## All the Upgrades
+
+В All the Upgrades я продолжил цепочку улучшений после незерита. Всемодий, вибраниум и унобтаниум теперь пригодятся и для автоматизации острова. В сборку v1.1.0 вошла версия мода 1.0.3. Введи @alltheupgrades в JEI, чтобы увидеть все 16 предметов.
+
+Каждая следующая ступень требует предыдущую. Начни с нужного тебе предмета и выбери металл под скриншотом. В списке ингредиентов можно отметить собранные материалы и посчитать затраты на несколько крафтов.
+
+## Ex Machinis · ускорение машин
+
+![Слева направо — Flux Hammer, Flux Sieve и Flux Compactor.](https://nikitakashin.github.io/play-assets/upgrades/machinis.webp)
+
+Поставь модуль в слот улучшения или щёлкни им по машине, чтобы заменить более слабый. Молот, сито и пресс обрабатывают до 64 предметов за цикл. У Item Buffer меняется интервал передачи, энергию он не расходует.
+
+Уровень | Тиков | Предм./с | RF/т
+--- | --- | --- | ---
+Незерит | 20 | 64 | 8 192
+Allthemodium | 10 | 128 | 16 384
+Vibranium | 5 | 256 | 32 768
+Unobtainium | 2 | 640 | 81 920
+ATM Star | 1 | 1 280 | 0
+
+Это максимум при 20 TPS и полной загрузке. До звезды ATM одна операция стоит 2 560 RF. Если сеть выдаёт только 16 384 RF за тик, вибраниумовый модуль уже не сможет постоянно работать на полной скорости.
+
+Первый модуль делается на верстаке. Для остальных понадобятся столы Extended Crafting на 5×5, 7×7 и 9×9. В последнем рецепте предыдущий модуль лежит в верхнем ряду, а звезда ATM — в центре.
+
+**Верстак · 3×3 → Улучшение из всемодия**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Нитро-кристалл" src="https://nikitakashin.github.io/play-assets/minecraft/powah-crystal_nitro.svg"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+| <img width="28" alt="Атомный сплав" src="https://nikitakashin.github.io/play-assets/minecraft/mekanism-alloy_atomic.svg"> | <img width="28" alt="Незеритовое улучшение Ex Machinis" src="https://nikitakashin.github.io/play-assets/minecraft/exmachinis-netherite_upgrade.png"> | <img width="28" alt="Атомный сплав" src="https://nikitakashin.github.io/play-assets/minecraft/mekanism-alloy_atomic.svg"> |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Нитро-кристалл" src="https://nikitakashin.github.io/play-assets/minecraft/powah-crystal_nitro.svg"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 4 × Слиток всемодия
+- 2 × Нитро-кристалл
+- 2 × Атомный сплав
+- 1 × Незеритовое улучшение Ex Machinis
+
+**Advanced Crafting Table · 5×5 → Улучшение из вибраниума**
+
+|   |   |   |   |   |
+| --- | --- | --- | --- | --- |
+|   |   | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> |   |   |
+|   | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Абсолютная схема управления" src="https://nikitakashin.github.io/play-assets/kit/ultimate_control_circuit.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   |
+| <img width="28" alt="Empowered Diamatine Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/actuallyadditions-empowered_diamatine_crystal.svg"> | <img width="28" alt="Sky Steel Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/megacells-sky_steel_ingot.png"> | <img width="28" alt="Улучшение из всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-allthemodium_upgrade.png"> | <img width="28" alt="Sky Steel Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/megacells-sky_steel_ingot.png"> | <img width="28" alt="Empowered Diamatine Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/actuallyadditions-empowered_diamatine_crystal.svg"> |
+|   | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Абсолютная схема управления" src="https://nikitakashin.github.io/play-assets/kit/ultimate_control_circuit.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   |
+|   |   | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> |   |   |
+
+- 2 × Crystaltine Ingot
+- 4 × Слиток вибраниума
+- 2 × Абсолютная схема управления
+- 2 × Empowered Diamatine Crystal
+- 2 × Sky Steel Ingot
+- 1 × Улучшение из всемодия
+
+**Elite Crafting Table · 7×7 → Улучшение из унобтаниума**
+
+|   |   |   |   |   |   |   |
+| --- | --- | --- | --- | --- | --- | --- |
+|   |   |   | <img width="28" alt="Нитро-кристалл" src="https://nikitakashin.github.io/play-assets/minecraft/powah-crystal_nitro.svg"> |   |   |   |
+|   | <img width="28" alt="Force Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/forcecraft-force_ingot.png"> |   |   |   | <img width="28" alt="Force Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/forcecraft-force_ingot.png"> |   |
+|   |   | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Insanium Essence" src="https://nikitakashin.github.io/play-assets/minecraft/mysticalagradditions-insanium_essence.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |   |   |
+| <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Entro Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/extendedae-entro_crystal.png"> | <img width="28" alt="Insanium Essence" src="https://nikitakashin.github.io/play-assets/minecraft/mysticalagradditions-insanium_essence.png"> | <img width="28" alt="Улучшение из вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-vibranium_upgrade.png"> | <img width="28" alt="Insanium Essence" src="https://nikitakashin.github.io/play-assets/minecraft/mysticalagradditions-insanium_essence.png"> | <img width="28" alt="Entro Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/extendedae-entro_crystal.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> |
+|   |   | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Insanium Essence" src="https://nikitakashin.github.io/play-assets/minecraft/mysticalagradditions-insanium_essence.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |   |   |
+|   | <img width="28" alt="Force Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/forcecraft-force_ingot.png"> |   |   |   | <img width="28" alt="Force Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/forcecraft-force_ingot.png"> |   |
+|   |   |   | <img width="28" alt="Нитро-кристалл" src="https://nikitakashin.github.io/play-assets/minecraft/powah-crystal_nitro.svg"> |   |   |   |
+
+- 2 × Нитро-кристалл
+- 4 × Force Ingot
+- 4 × Слиток унобтаниума
+- 4 × Insanium Essence
+- 2 × Ultimate Catalyst
+- 2 × Entro Crystal
+- 1 × Улучшение из вибраниума
+
+**Ultimate Crafting Table · 9×9 → Улучшение со звездой ATM**
+
+|   |   |   |   |   |   |   |   |   |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|   |   |   |   | <img width="28" alt="Улучшение из унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-unobtainium_upgrade.png"> |   |   |   |   |
+|   |   |   | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |   |   |   |
+|   |   |   | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> |   |   |   |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+|   | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |   | <img width="28" alt="Звезда ATM" src="https://nikitakashin.github.io/play-assets/kit/atm_star.png"> |   | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   |
+|   |   | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> |   |   |
+|   |   | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> |   |   |
+|   | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |   |   |   | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |   |   |   |   |   |   |   | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 1 × Улучшение из унобтаниума
+- 10 × Слиток всемодия
+- 7 × Слиток вибраниума
+- 8 × Ultimate Catalyst
+- 5 × Слиток унобтаниума
+- 4 × Crystaltine Ingot
+- 1 × Звезда ATM
+
+## Ex Deorum · сетки
+
+![На дубовых ситах слева направо стоят сетки из всемодия, вибраниума и унобтаниума.](https://nikitakashin.github.io/play-assets/upgrades/meshes.webp)
+
+На кузнечном столе положи слева кузнечный шаблон, по центру сетку предыдущей ступени, справа слиток. Начни с незеритовой сетки. Чары сохранятся.
+
+Мод умножает шанс каждой попытки в биномиальных рецептах незеритовой сетки. Число попыток остаётся прежним, потолок шанса — 100%. Например, вот как меняется шанс получить самородок всемодия из песка.
+
+Сетка | Множитель | Самородок
+--- | --- | ---
+Незерит | ×1 | 6%
+Allthemodium | ×1,10 | 6,6%
+Vibranium | ×1,20 | 7,2%
+Unobtainium | ×1,30 | 7,8%
+
+Сетки подходят обычному ситу и сжатому ситу. В Flux Sieve загружай обычное сырьё. Если выход заполнится, остаток добычи дождётся свободного места.
+
+**Кузнечный стол → Сетка из всемодия**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Шаблон всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_upgrade_smithing_template.png"> | <img width="28" alt="Незеритовая сетка" src="https://nikitakashin.github.io/play-assets/minecraft/exdeorum-netherite_mesh.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 1 × Шаблон всемодия
+- 1 × Незеритовая сетка
+- 1 × Слиток всемодия
+
+**Кузнечный стол → Сетка из вибраниума**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Шаблон вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_upgrade_smithing_template.png"> | <img width="28" alt="Сетка из всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-allthemodium_mesh.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+
+- 1 × Шаблон вибраниума
+- 1 × Сетка из всемодия
+- 1 × Слиток вибраниума
+
+**Кузнечный стол → Сетка из унобтаниума**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Шаблон унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_upgrade_smithing_template.png"> | <img width="28" alt="Сетка из вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-vibranium_mesh.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+
+- 1 × Шаблон унобтаниума
+- 1 × Сетка из вибраниума
+- 1 × Слиток унобтаниума
+
+## CobbleGen Galore · генераторы
+
+![Три ступени после незерита. Слева направо — Allthemodium, Vibranium и Unobtainium.](https://nikitakashin.github.io/play-assets/upgrades/generators.webp)
+
+В центр верстака положи незеритовый генератор, по бокам два стекла. Заполни верхний и нижний ряды слитками. Повтори с новым генератором и следующим металлом.
+
+Чтобы получать булыжник, поставь воду и лаву по разные стороны генератора. Под ним оставь воздух, а прямо сверху поставь ящик. Без хранилища генератор заполнит свой внутренний стак и остановится.
+
+Генератор | Блоков за 20 тиков | Стаков
+--- | --- | ---
+Allthemodium | 128 | 2
+Vibranium | 256 | 4
+Unobtainium | 512 | 8
+
+Цифры относятся к булыжнику при свободном месте в хранилище. Для других блоков сверься с таблицей жидкостей и оснований.
+
+**Верстак · 3×3 → Генератор блоков из всемодия**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+| <img width="28" alt="Стекло" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> | <img width="28" alt="Незеритовый генератор" src="https://nikitakashin.github.io/play-assets/minecraft/cobblegengalore-block_gen_netherite.svg"> | <img width="28" alt="Стекло" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 6 × Слиток всемодия
+- 2 × Стекло
+- 1 × Незеритовый генератор
+
+**Верстак · 3×3 → Генератор блоков из вибраниума**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+| <img width="28" alt="Стекло" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> | <img width="28" alt="Генератор блоков из всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-block_generator_allthemodium.svg"> | <img width="28" alt="Стекло" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> |
+| <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+
+- 6 × Слиток вибраниума
+- 2 × Стекло
+- 1 × Генератор блоков из всемодия
+
+**Верстак · 3×3 → Генератор блоков из унобтаниума**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+| <img width="28" alt="Стекло" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> | <img width="28" alt="Генератор блоков из вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-block_generator_vibranium.svg"> | <img width="28" alt="Стекло" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> |
+| <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+
+- 6 × Слиток унобтаниума
+- 2 × Стекло
+- 1 × Генератор блоков из вибраниума
+
+## Sophisticated Storage · размер стака
+
+![Золотой, алмазный и незеритовый сундуки. Модули работают также в бочках и шалкерах Sophisticated Storage.](https://nikitakashin.github.io/play-assets/upgrades/storage.webp)
+
+Начни со Stack Upgrade Tier 5. В центр верстака положи модуль, по углам четыре слитка, в оставшиеся ячейки четыре жемчужины Эндера. Установи результат в слот улучшений хранилища.
+
+Модуль увеличивает число предметов в каждой ячейке. Если взять обычный стак из 64 предметов без других множителей, получится так.
+
+Модуль | Множитель | Из стака в 64
+--- | --- | ---
+Allthemodium | ×64 | 4 096
+Vibranium | ×128 | 8 192
+Unobtainium | ×256 | 16 384
+
+**Верстак · 3×3 → Улучшение вместимости из всемодия**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+| <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Улучшение вместимости V" src="https://nikitakashin.github.io/play-assets/minecraft/sophisticatedstorage-stack_upgrade_tier_5.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 4 × Слиток всемодия
+- 4 × Эндер-жемчуг
+- 1 × Улучшение вместимости V
+
+**Верстак · 3×3 → Улучшение вместимости из вибраниума**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+| <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Улучшение вместимости из всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-allthemodium_storage_upgrade.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+
+- 4 × Слиток вибраниума
+- 4 × Эндер-жемчуг
+- 1 × Улучшение вместимости из всемодия
+
+**Верстак · 3×3 → Улучшение вместимости из унобтаниума**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+| <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Улучшение вместимости из вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-vibranium_storage_upgrade.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+
+- 4 × Слиток унобтаниума
+- 4 × Эндер-жемчуг
+- 1 × Улучшение вместимости из вибраниума
+
+## Functional Storage · ящики и баки
+
+![Ящики с одним, двумя и четырьмя отсеками. В таблице указана вместимость одного отсека.](https://nikitakashin.github.io/play-assets/upgrades/drawers.webp)
+
+Здесь в центр нужен Netherite Upgrade из Functional Storage. Нажми улучшением на боковую стенку ящика. При клике по лицевой стороне модуль можно случайно положить внутрь как обычный предмет.
+
+Модуль | 1×1 | 1×2 | 2×2
+--- | --- | --- | ---
+Allthemodium | 131 072 | 65 536 | 32 768
+Vibranium | 262 144 | 131 072 | 65 536
+Unobtainium | 524 288 | 262 144 | 131 072
+
+Расчёт для одного модуля и предметов со стаком 64. Модули можно сочетать. Если улучшение не снимается, сначала забери предметы, которые перестанут помещаться.
+
+Модуль | Предметы | Жидкости | Радиус в блоках
+--- | --- | --- | ---
+Allthemodium | ×64 | ×32 | 128
+Vibranium | ×128 | ×64 | 256
+Unobtainium | ×256 | ×128 | 512
+
+Последний столбец показывает радиус контроллера. Например, с вибраниумовым модулем контроллер охватывает 256 блоков, а бак на 32 ведра с таким же модулем вмещает 2 048 вёдер.
+
+**Верстак · 3×3 → Улучшение ящика из всемодия**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+| <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Незеритовое улучшение ящика" src="https://nikitakashin.github.io/play-assets/minecraft/functionalstorage-netherite_upgrade.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 4 × Слиток всемодия
+- 4 × Эндер-жемчуг
+- 1 × Незеритовое улучшение ящика
+
+**Верстак · 3×3 → Улучшение ящика из вибраниума**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+| <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Улучшение ящика из всемодия" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-allthemodium_drawer_upgrade.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+
+- 4 × Слиток вибраниума
+- 4 × Эндер-жемчуг
+- 1 × Улучшение ящика из всемодия
+
+**Верстак · 3×3 → Улучшение ящика из унобтаниума**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+| <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Улучшение ящика из вибраниума" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-vibranium_drawer_upgrade.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Эндер-жемчуг" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Слиток унобтаниума" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+
+- 4 × Слиток унобтаниума
+- 4 × Эндер-жемчуг
+- 1 × Улучшение ящика из вибраниума
+
+## Новые рецепты ресурсов
+
+### Sky Steel
+
+В Crystal Assembler из ExtendedAE загрузи 4 заряженных кристалла истинного кварца, 4 железных слитка и 4 блока Sky Stone. Добавь 100 mB лавы. За 10 000 FE получишь 8 слитков для вибраниумового улучшения и других крафтов.
+
+### Entro Dust
+
+Один кристалл Entro даёт одну пыль. Подойдут SAG Mill из Ender IO, Crusher или Crushing Factory из Mekanism. Вариант с высекателем AE2 тоже работает.
+
+### Soul Dust
+
+Просей песок душ через алмазную или незеритовую сетку. Подходит и сжатый песок душ в усиленном сите. Переплавь добычу три раза, каждый раз перекладывая результат обратно в печь. Цепочка — Soulium Dust → Soulstone → Smooth Soulstone → Soul Dust.
+
+<!-- sky-releases -->
+## История версий
+
+Все кнопки ведут в один пост Сямыча в Telegram. Выбери там нужный выпуск. Первая версия обозначена в посте как v1.0.
+
+### v1.1.0 · 16.12.2026
+
+- Добавлен All the Upgrades 1.0.3. У Ex Machinis появились улучшения из всемодия, вибраниума, унобтаниума и звезды ATM. Для Ex Deorum, CobbleGen Galore, Sophisticated Storage и Functional Storage доступны три ступени из металлов ATM. В JEI ищи @alltheupgrades.
+- Исправлены сброс прокрутки и перестановка строк в Pattern Access Terminal из AE2 при работе фабрик Mekanism. Переименовывать поставщиков шаблонов не нужно.
+- Кристаллы Entro теперь можно измельчать в SAG Mill из Ender IO, дробилке и дробильных фабриках Mekanism.
+- В Crystal Assembler из ExtendedAE можно изготовить 8 слитков Sky Steel из 4 заряженных кристаллов истинного кварца, 4 железных слитков, 4 блоков Sky Stone и 100 mB лавы. В JEI есть подсказка на русском и английском.
+- Для получения Soul Dust просей песок душ через алмазную или незеритовую сетку. Подходит и сжатый песок душ в усиленном сите. Трижды переплавь материал по цепочке Soulium Dust → Soulstone → Smooth Soulstone → Soul Dust.
+- У сборки появился собственный номер версии. Теперь он совпадает в названии архива и настройках Better Compatibility Checker.
+
+[Скачать v1.1.0](https://t.me/syamich3912/835)
+
+### v1.0.0 · 15.12.2026
+
+- Первый полный архив от 15 декабря. В истории ему присвоена версия 1.0.0. В самой игре этот выпуск показывал версию основы ATM11 0.16.0-beta.
+- Старт на острове с заданиями FTB Quests, просеивание ресурсов в Ex Deorum и автоматизация в Ex Machinis. Можно выбрать и обычную генерацию мира.
+- Для острова добавлены рецепты штампов AE2, вибраниума, унобтаниума и кузнечных шаблонов.
+
+[Скачать v1.0.0](https://t.me/syamich3912/835)
+<!-- /sky-releases -->
 
 Рецепты и шансы взяты из моей сборки на базе ATM11 0.16.0-beta. Текстуры предметов и модели блоков — из Minecraft и соответствующих модов.
 

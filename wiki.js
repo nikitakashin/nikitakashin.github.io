@@ -109,7 +109,7 @@
     for (const recipe of all('.recipe', chapter)) {
       const name = recipe.querySelector('.product span:last-child').lastChild.textContent.replace(/^ × /,'');
       const words = all('.part-name',recipe).map(s => s.textContent+' '+s.parentNode.title);
-      add(recipe, name, section, recipe.querySelector('.product img'), [recipe.dataset.output,...words].join(' '));
+      add(recipe, name, section, recipe.querySelector('.product img'), [recipe.dataset.output,recipe.dataset.alias || '',...words].join(' '));
     }
     for (const item of all('.rim-entry',chapter)) {
       add(item, item.querySelector('h3').textContent, item.querySelector('.stat').textContent, item.querySelector('img'), item.dataset.alias+' '+item.textContent);

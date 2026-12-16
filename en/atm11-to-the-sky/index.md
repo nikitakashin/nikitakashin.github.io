@@ -2,17 +2,21 @@
 
 [Сямыч Play](https://www.youtube.com/@Syamich) · [Русский](https://nikitakashin.github.io/ru/atm11-to-the-sky/index.md)
 
-I loved starting ATM10 To the Sky with one tree above the void. I wanted that same start in ATM11. Here’s the route I built from a wooden sieve to four Unobtainium ingots.
+Minecraft Java 26.1.2 · v1.1.0
+
+Start with an oak tree over the void and work your way to the ATM Star. I made All the Upgrades for this pack, adding 16 items for sieves, machines, generators and storage.
 
 ## Installing the pack
 
 ATM11 To the Sky by Сямыч is my unofficial take on All the Mods 11 0.16.0-beta for Minecraft Java 26.1.2 and NeoForge 26.1.2.130. You can still explore structures and mine ore in a regular world. On the island, even your first diamonds come through a sieve.
 
-> [Download the ZIP on Telegram](https://t.me/c/2058021575/1363). It includes installation instructions in English and Russian. These recipes are specific to my pack and may differ from stock ATM11.
+> [Choose a release on Telegram](https://t.me/syamich3912/835). For a fresh install, get the full ZIP and open INSTALL-EN.txt. For an existing world, follow the update steps below.
 
 For a manual install, create a separate Minecraft Java 26.1.2 instance with NeoForge 26.1.2.130 and 64-bit Java 25. Allocate at least 6 GB of RAM. Launch the empty instance once, then quit.
 
 Copy the contents of the archive’s minecraft folder into the instance’s game directory. Check that mods, config and kubegroovy sit side by side. The pack includes its own mods. Keep it separate from any existing ATM11 installation.
+
+If you have the December 15 release, quit the game and back up your world. Open UPDATE-EN.txt and merge the folders from the update with your instance. If you previously installed All the Upgrades separately, keep just one JAR for that mod in mods.
 
 ## One oak and a spare sapling
 
@@ -455,6 +459,348 @@ The star has its own progression. This recipe requires neither Vibranium nor Uno
 - **14 × Allthemodium Block** — That’s 126 ingots, or 1,134 nuggets. Route the output of your sieve through two consecutive 3×3 packing steps.
 - **10 × Crystaltine Block** — Craft the ingots on an Elite table or higher. Reserve Nether Stars for the two star blocks in the lower half of the recipe as well.
 - **5 × Ultimate Control Circuit** — Sift gravel for osmium and copper to start Mekanism. Set up a Metallurgic Infuser and work through the alloy tiers up to Atomic Alloy.
+
+## All the Upgrades
+
+I built All the Upgrades to take island automation beyond netherite. You can use Allthemodium, Vibranium and Unobtainium to improve five different parts of your base. Pack v1.1.0 includes mod version 1.0.3. Search JEI for @alltheupgrades to see all 16 items.
+
+Each tier builds on the previous one. Pick a metal below a screenshot to see its recipe. Tick off ingredients as you collect them or increase the batch count to plan several upgrades.
+
+## Ex Machinis · faster machines
+
+![From left to right — Flux Hammer, Flux Sieve and Flux Compactor.](https://nikitakashin.github.io/play-assets/upgrades/machinis.webp)
+
+Insert the module into the upgrade slot or use it on the machine to replace a lower tier. The hammer, sieve and compactor handle up to 64 items per cycle. The Item Buffer transfers items more frequently and uses no power.
+
+Tier | Ticks | Items/s | RF/t
+--- | --- | --- | ---
+Netherite | 20 | 64 | 8 192
+Allthemodium | 10 | 128 | 16 384
+Vibranium | 5 | 256 | 32 768
+Unobtainium | 2 | 640 | 81 920
+ATM Star | 1 | 1 280 | 0
+
+These are peak rates at 20 TPS with full batches. Each operation costs 2,560 RF until the ATM Star tier. If your cables can deliver only 16,384 RF per tick, a Vibranium module will have to pause to recharge.
+
+Start at a crafting table, then move to the 5×5, 7×7 and 9×9 tables from Extended Crafting. In the last recipe, put the previous module in the top row and the ATM Star in the centre.
+
+**Crafting Table · 3×3 → Allthemodium Upgrade**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Nitro Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/powah-crystal_nitro.svg"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+| <img width="28" alt="Atomic Alloy" src="https://nikitakashin.github.io/play-assets/minecraft/mekanism-alloy_atomic.svg"> | <img width="28" alt="Netherite Upgrade · Ex Machinis" src="https://nikitakashin.github.io/play-assets/minecraft/exmachinis-netherite_upgrade.png"> | <img width="28" alt="Atomic Alloy" src="https://nikitakashin.github.io/play-assets/minecraft/mekanism-alloy_atomic.svg"> |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Nitro Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/powah-crystal_nitro.svg"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 4 × Allthemodium Ingot
+- 2 × Nitro Crystal
+- 2 × Atomic Alloy
+- 1 × Netherite Upgrade · Ex Machinis
+
+**Advanced Crafting Table · 5×5 → Vibranium Upgrade**
+
+|   |   |   |   |   |
+| --- | --- | --- | --- | --- |
+|   |   | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> |   |   |
+|   | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Ultimate Control Circuit" src="https://nikitakashin.github.io/play-assets/kit/ultimate_control_circuit.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   |
+| <img width="28" alt="Empowered Diamatine Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/actuallyadditions-empowered_diamatine_crystal.svg"> | <img width="28" alt="Sky Steel Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/megacells-sky_steel_ingot.png"> | <img width="28" alt="Allthemodium Upgrade" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-allthemodium_upgrade.png"> | <img width="28" alt="Sky Steel Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/megacells-sky_steel_ingot.png"> | <img width="28" alt="Empowered Diamatine Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/actuallyadditions-empowered_diamatine_crystal.svg"> |
+|   | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Ultimate Control Circuit" src="https://nikitakashin.github.io/play-assets/kit/ultimate_control_circuit.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   |
+|   |   | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> |   |   |
+
+- 2 × Crystaltine Ingot
+- 4 × Vibranium Ingot
+- 2 × Ultimate Control Circuit
+- 2 × Empowered Diamatine Crystal
+- 2 × Sky Steel Ingot
+- 1 × Allthemodium Upgrade
+
+**Elite Crafting Table · 7×7 → Unobtainium Upgrade**
+
+|   |   |   |   |   |   |   |
+| --- | --- | --- | --- | --- | --- | --- |
+|   |   |   | <img width="28" alt="Nitro Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/powah-crystal_nitro.svg"> |   |   |   |
+|   | <img width="28" alt="Force Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/forcecraft-force_ingot.png"> |   |   |   | <img width="28" alt="Force Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/forcecraft-force_ingot.png"> |   |
+|   |   | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Insanium Essence" src="https://nikitakashin.github.io/play-assets/minecraft/mysticalagradditions-insanium_essence.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |   |   |
+| <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Entro Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/extendedae-entro_crystal.png"> | <img width="28" alt="Insanium Essence" src="https://nikitakashin.github.io/play-assets/minecraft/mysticalagradditions-insanium_essence.png"> | <img width="28" alt="Vibranium Upgrade" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-vibranium_upgrade.png"> | <img width="28" alt="Insanium Essence" src="https://nikitakashin.github.io/play-assets/minecraft/mysticalagradditions-insanium_essence.png"> | <img width="28" alt="Entro Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/extendedae-entro_crystal.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> |
+|   |   | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Insanium Essence" src="https://nikitakashin.github.io/play-assets/minecraft/mysticalagradditions-insanium_essence.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |   |   |
+|   | <img width="28" alt="Force Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/forcecraft-force_ingot.png"> |   |   |   | <img width="28" alt="Force Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/forcecraft-force_ingot.png"> |   |
+|   |   |   | <img width="28" alt="Nitro Crystal" src="https://nikitakashin.github.io/play-assets/minecraft/powah-crystal_nitro.svg"> |   |   |   |
+
+- 2 × Nitro Crystal
+- 4 × Force Ingot
+- 4 × Unobtainium Ingot
+- 4 × Insanium Essence
+- 2 × Ultimate Catalyst
+- 2 × Entro Crystal
+- 1 × Vibranium Upgrade
+
+**Ultimate Crafting Table · 9×9 → ATM Star Upgrade**
+
+|   |   |   |   |   |   |   |   |   |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|   |   |   |   | <img width="28" alt="Unobtainium Upgrade" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-unobtainium_upgrade.png"> |   |   |   |   |
+|   |   |   | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |   |   |   |
+|   |   |   | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> |   |   |   |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+|   | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |   | <img width="28" alt="ATM Star" src="https://nikitakashin.github.io/play-assets/kit/atm_star.png"> |   | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   |
+|   |   | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Crystaltine Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/extendedcrafting-crystaltine_ingot.png"> |   |   |
+|   |   | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Ultimate Catalyst" src="https://nikitakashin.github.io/play-assets/kit/ultimate_catalyst.svg"> |   |   |
+|   | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |   |   |   | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |   |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |   |   |   |   |   |   |   | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 1 × Unobtainium Upgrade
+- 10 × Allthemodium Ingot
+- 7 × Vibranium Ingot
+- 8 × Ultimate Catalyst
+- 5 × Unobtainium Ingot
+- 4 × Crystaltine Ingot
+- 1 × ATM Star
+
+## Ex Deorum · sieve meshes
+
+![Oak sieves fitted with Allthemodium, Vibranium and Unobtainium meshes, from left to right.](https://nikitakashin.github.io/play-assets/upgrades/meshes.webp)
+
+At a smithing table, place the smithing template on the left, your current mesh in the middle and an ingot on the right. Start with a Netherite Mesh. The upgrade keeps its enchantments.
+
+The mod multiplies the chance per roll in Netherite Mesh recipes that use binomial drops. The roll count stays the same and the chance caps at 100%. Here’s what that means when sifting sand for an Allthemodium nugget.
+
+Mesh | Multiplier | Nugget chance
+--- | --- | ---
+Netherite | ×1 | 6%
+Allthemodium | ×1.10 | 6.6%
+Vibranium | ×1.20 | 7.2%
+Unobtainium | ×1.30 | 7.8%
+
+Use the meshes in regular sieves and compressed sieves. Feed uncompressed blocks to the Flux Sieve. If its output fills up, the remaining drops wait for space.
+
+**Smithing Table → Allthemodium Mesh**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Allthemodium Upgrade Smithing Template" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_upgrade_smithing_template.png"> | <img width="28" alt="Netherite Mesh" src="https://nikitakashin.github.io/play-assets/minecraft/exdeorum-netherite_mesh.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 1 × Allthemodium Upgrade Smithing Template
+- 1 × Netherite Mesh
+- 1 × Allthemodium Ingot
+
+**Smithing Table → Vibranium Mesh**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Vibranium Upgrade Smithing Template" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_upgrade_smithing_template.png"> | <img width="28" alt="Allthemodium Mesh" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-allthemodium_mesh.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+
+- 1 × Vibranium Upgrade Smithing Template
+- 1 × Allthemodium Mesh
+- 1 × Vibranium Ingot
+
+**Smithing Table → Unobtainium Mesh**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Unobtainium Upgrade Smithing Template" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_upgrade_smithing_template.png"> | <img width="28" alt="Vibranium Mesh" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-vibranium_mesh.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+
+- 1 × Unobtainium Upgrade Smithing Template
+- 1 × Vibranium Mesh
+- 1 × Unobtainium Ingot
+
+## CobbleGen Galore · block generators
+
+![Three tiers beyond Netherite. Left to right — Allthemodium, Vibranium and Unobtainium.](https://nikitakashin.github.io/play-assets/upgrades/generators.webp)
+
+Put a Netherite Block Generator in the middle and glass on either side. Fill the top and bottom rows with ingots. Repeat with the new generator and the next metal.
+
+For cobblestone, place water and lava on opposite sides, leave air below the generator and put a drawer directly above it. Without storage, the internal buffer fills up after one stack.
+
+Generator | Blocks per 20 ticks | Stacks
+--- | --- | ---
+Allthemodium | 128 | 2
+Vibranium | 256 | 4
+Unobtainium | 512 | 8
+
+These rates apply to cobblestone with room in the destination inventory. For other blocks, check the fluid and base combinations.
+
+**Crafting Table · 3×3 → Allthemodium Block Generator**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+| <img width="28" alt="Glass" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> | <img width="28" alt="Netherite Block Generator" src="https://nikitakashin.github.io/play-assets/minecraft/cobblegengalore-block_gen_netherite.svg"> | <img width="28" alt="Glass" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 6 × Allthemodium Ingot
+- 2 × Glass
+- 1 × Netherite Block Generator
+
+**Crafting Table · 3×3 → Vibranium Block Generator**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+| <img width="28" alt="Glass" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> | <img width="28" alt="Allthemodium Block Generator" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-block_generator_allthemodium.svg"> | <img width="28" alt="Glass" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> |
+| <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+
+- 6 × Vibranium Ingot
+- 2 × Glass
+- 1 × Allthemodium Block Generator
+
+**Crafting Table · 3×3 → Unobtainium Block Generator**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+| <img width="28" alt="Glass" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> | <img width="28" alt="Vibranium Block Generator" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-block_generator_vibranium.svg"> | <img width="28" alt="Glass" src="https://nikitakashin.github.io/play-assets/minecraft/minecraft-glass.svg"> |
+| <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+
+- 6 × Unobtainium Ingot
+- 2 × Glass
+- 1 × Vibranium Block Generator
+
+## Sophisticated Storage · stack size
+
+![Gold, diamond and netherite chests. These upgrades also fit barrels and shulker boxes from Sophisticated Storage.](https://nikitakashin.github.io/play-assets/upgrades/storage.webp)
+
+Start with a Stack Upgrade Tier 5. Put it in the centre, four ingots in the corners and four ender pearls in the remaining slots. Insert the result into a storage upgrade slot.
+
+Each module increases the number of items you can keep in a single slot. These examples use a base stack of 64 with no other multipliers.
+
+Module | Multiplier | Base stack of 64
+--- | --- | ---
+Allthemodium | ×64 | 4 096
+Vibranium | ×128 | 8 192
+Unobtainium | ×256 | 16 384
+
+**Crafting Table · 3×3 → Allthemodium Stack Upgrade**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+| <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Stack Upgrade Tier 5" src="https://nikitakashin.github.io/play-assets/minecraft/sophisticatedstorage-stack_upgrade_tier_5.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 4 × Allthemodium Ingot
+- 4 × Ender Pearl
+- 1 × Stack Upgrade Tier 5
+
+**Crafting Table · 3×3 → Vibranium Stack Upgrade**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+| <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Allthemodium Stack Upgrade" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-allthemodium_storage_upgrade.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+
+- 4 × Vibranium Ingot
+- 4 × Ender Pearl
+- 1 × Allthemodium Stack Upgrade
+
+**Crafting Table · 3×3 → Unobtainium Stack Upgrade**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+| <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Vibranium Stack Upgrade" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-vibranium_storage_upgrade.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+
+- 4 × Unobtainium Ingot
+- 4 × Ender Pearl
+- 1 × Vibranium Stack Upgrade
+
+## Functional Storage · drawers and tanks
+
+![Drawers with one, two and four compartments. The table shows capacity per compartment.](https://nikitakashin.github.io/play-assets/upgrades/drawers.webp)
+
+The centre ingredient here is a Netherite Upgrade from Functional Storage. Use the upgrade on the side of the drawer. Clicking the front can store the module as an item instead.
+
+Module | 1×1 | 1×2 | 2×2
+--- | --- | --- | ---
+Allthemodium | 131 072 | 65 536 | 32 768
+Vibranium | 262 144 | 131 072 | 65 536
+Unobtainium | 524 288 | 262 144 | 131 072
+
+The figures assume one upgrade and items that stack to 64. You can combine upgrades. If a module won’t come out, first remove the items that would exceed the smaller capacity.
+
+Module | Items | Fluids | Range in blocks
+--- | --- | --- | ---
+Allthemodium | ×64 | ×32 | 128
+Vibranium | ×128 | ×64 | 256
+Unobtainium | ×256 | ×128 | 512
+
+The last column shows controller range. With a Vibranium module the controller reaches 256 blocks. In a tank, the same upgrade takes capacity from 32 buckets to 2,048.
+
+**Crafting Table · 3×3 → Allthemodium Drawer Upgrade**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+| <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Netherite Upgrade · Functional Storage" src="https://nikitakashin.github.io/play-assets/minecraft/functionalstorage-netherite_upgrade.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Allthemodium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-allthemodium_ingot.png"> |
+
+- 4 × Allthemodium Ingot
+- 4 × Ender Pearl
+- 1 × Netherite Upgrade · Functional Storage
+
+**Crafting Table · 3×3 → Vibranium Drawer Upgrade**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+| <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Allthemodium Drawer Upgrade" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-allthemodium_drawer_upgrade.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Vibranium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-vibranium_ingot.png"> |
+
+- 4 × Vibranium Ingot
+- 4 × Ender Pearl
+- 1 × Allthemodium Drawer Upgrade
+
+**Crafting Table · 3×3 → Unobtainium Drawer Upgrade**
+
+|   |   |   |
+| --- | --- | --- |
+| <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+| <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Vibranium Drawer Upgrade" src="https://nikitakashin.github.io/play-assets/minecraft/alltheupgrades-vibranium_drawer_upgrade.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> |
+| <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> | <img width="28" alt="Ender Pearl" src="https://nikitakashin.github.io/play-assets/kit/ender_pearl.png"> | <img width="28" alt="Unobtainium Ingot" src="https://nikitakashin.github.io/play-assets/minecraft/allthemodium-unobtainium_ingot.png"> |
+
+- 4 × Unobtainium Ingot
+- 4 × Ender Pearl
+- 1 × Vibranium Drawer Upgrade
+
+## New resource recipes
+
+### Sky Steel
+
+Put 4 Charged Certus Quartz Crystals, 4 iron ingots and 4 Sky Stone blocks into the ExtendedAE Crystal Assembler. Add 100 mB of lava. Each batch costs 10,000 FE and yields 8 ingots.
+
+### Entro Dust
+
+One Entro Crystal yields one dust. Use an Ender IO SAG Mill, a Mekanism Crusher or a Crushing Factory. The AE2 Inscriber still works too.
+
+### Soul Dust
+
+Sift Soul Sand with a Diamond or Netherite Mesh. Compressed Soul Sand works in the Compressed Sieve too. Smelt the result three times, feeding each output back into the furnace. Soulium Dust → Soulstone → Smooth Soulstone → Soul Dust.
+
+<!-- sky-releases -->
+## Changelog
+
+All download buttons open the same Telegram post. Select the release you want there. The original release is listed as v1.0.
+
+### v1.1.0 · 2026-12-16
+
+- Added All the Upgrades 1.0.3. Ex Machinis gains Allthemodium, Vibranium, Unobtainium and ATM Star upgrades. Ex Deorum, CobbleGen Galore, Sophisticated Storage and Functional Storage gain three ATM metal tiers. Search JEI for @alltheupgrades.
+- Fixed scrolling and row order in the AE2 Pattern Access Terminal while Mekanism factories are running. No need to rename pattern providers.
+- Grind Entro crystals into dust in the Ender IO SAG Mill, Mekanism Crusher or Crushing Factory.
+- Make 8 Sky Steel Ingots in the ExtendedAE Crystal Assembler using 4 Charged Certus Quartz Crystals, 4 iron ingots, 4 Sky Stone blocks and 100 mB of lava. JEI includes instructions in English and Russian.
+- For Soul Dust, sift Soul Sand through a Diamond or Netherite Mesh. Compressed Soul Sand also works in a Compressed Sieve. Smelt the output in three steps, going from Soulium Dust to Soulstone, Smooth Soulstone and finally Soul Dust.
+- The archive name and Better Compatibility Checker now show the community pack's own version.
+
+[Download v1.1.0](https://t.me/syamich3912/835)
+
+### v1.0.0 · 2026-12-15
+
+- The original December 15 archive is listed here as 1.0.0. The game displayed the upstream ATM11 version 0.16.0-beta.
+- Start on an island with FTB Quests, sift resources in Ex Deorum and automate them with Ex Machinis. Normal terrain is also available.
+- Island recipes for AE2 presses, Vibranium, Unobtainium and smithing templates.
+
+[Download v1.0.0](https://t.me/syamich3912/835)
+<!-- /sky-releases -->
 
 Recipes and drop rates come from my build of ATM11 0.16.0-beta. Item textures and block models come from Minecraft and the respective mods.
 
